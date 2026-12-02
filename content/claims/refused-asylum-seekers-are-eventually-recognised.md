@@ -21,13 +21,13 @@ layout: claim.njk
 permalink: /common-claims/refused-asylum-seekers-are-eventually-recognised/
 order: 6
 suppressPageHeader: true
-period: year ending June 2026
+period: year ending September 2026
 source: Home Office; Ministry of Justice/HMCTS
 ---
 
 ## What the data says
 
-In the year ending June 2026, {{asylum/asylum-initial-decision-grant-rate}}% of initial
+In the year ending September 2026, {{asylum/asylum-initial-decision-grant-rate}}% of initial
 decisions resulted in a grant of protection or other leave. That rate is published on the
 **main-applicant** basis.
 
@@ -91,7 +91,7 @@ and other grants. A rise in grants of protection or other leave is therefore not
 as a rise in refugee recognition, which is what this claim asserts.
 
 There is also a period problem worth naming. The {{asylum/asylum-initial-decision-grant-rate}}% initial grant rate covers a full
-year to June 2026. The {{asylum/asylum-appeal-success-rate}}% appeal success rate covers a single quarter. Setting one
+year to September 2026. The {{asylum/asylum-appeal-success-rate}}% appeal success rate covers a single quarter. Setting one
 directly against the other, as though they described the same population over the same
 period, is not a valid comparison, and it is the comparison the claim implicitly makes.
 
@@ -122,7 +122,7 @@ relevant cases has not concluded.
 ## Source notes
 
 Initial decisions and grant rate: Home Office, immigration system statistics, year ending
-June 2026, published 27 August 2026. The published [grant rate](/what-the-words-mean/#grant-rate) is calculated on main
+September 2026, published 26 November 2026. The published [grant rate](/what-the-words-mean/#grant-rate) is calculated on main
 applicants; the refusal count above is on the [people basis](/what-the-words-mean/#people-and-cases),
 including dependants. The two
 bases are not interchangeable, which is why the rate and the count are cited separately
@@ -135,7 +135,7 @@ provisional and liable to revision; the quarter before it is marked revised in t
 table.
 
 **This page mixes three reference periods,** and they cannot be set against one another: a
-year to June 2026 for the initial decisions, a quarter to June 2026 for the appeals, and
+year to September 2026 for the initial decisions, a quarter to June 2026 for the appeals, and
 cohorts of claims made between 2007 and 2022 for the later grant rates.
 
 The 8 to 29 percentage point gap is a cohort measurement covering claims made between
