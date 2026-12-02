@@ -23,14 +23,14 @@ layout: claim.njk
 permalink: /common-claims/the-asylum-backlog-is-one-number/
 order: 10
 suppressPageHeader: true
-period: as at 30 June 2026
+period: as at 30 September 2026 (first decisions) and 30 June 2026 (appeals)
 source: Home Office; Ministry of Justice/HMCTS
 ---
 
 ## What the data says
 
 **Start with the smallest version of the problem.** One queue, the wait for a first Home
-Office decision, is published as two figures for the same 30 June 2026:
+Office decision, is published as two figures for the same 30 September 2026:
 {{asylum/asylum-backlog-people-awaiting-an-initial-decision}} people, or
 {{asylum/asylum-backlog-cases-awaiting-an-initial-decision}} cases. Nothing is wrong with
 either. They count [people or main applicants](/what-the-words-mean/#people-and-cases), and
@@ -107,8 +107,10 @@ queue is meant, which is why the fix for both is the same question.
 
 ## Source notes
 
-First-decision queue, the peak, the 2019 figure and asylum support: Home Office, immigration
-system statistics, year ending June 2026, published 27 August 2026. The people and cases
+First-decision queue, the 2019 figure and asylum support: Home Office, immigration
+system statistics, year ending September 2026, published 26 November 2026. The peak: the same
+statistics, year ending June 2026, published 27 August 2026, the last edition whose release
+page states it. The people and cases
 figures for the queue come from the same release and count different things.
 
 Appeals: HM Courts and Tribunals Service / Ministry of Justice tribunals statistics, as at 30
@@ -119,8 +121,8 @@ current, and shown as stale rather than dropped**, because the gap is the point:
 the wider breakdown was suspended pending a new caseworking system.
 
 **This page compares stocks with stocks and does not subtract across publishers.** The
-first-decision queue and the appeals queue are both point-in-time counts at 30 June 2026, each
-from a different body on its own cycle and in its own unit, so the sentence
+first-decision queue is a point-in-time count at 30 September 2026 and the appeals queue one at
+30 June 2026, each from a different body on its own cycle and in its own unit, so the sentence
 naming both gives each its own figure rather than a total or a difference.
 
 **On selection.** This site checks propositions that circulate rather than quotations

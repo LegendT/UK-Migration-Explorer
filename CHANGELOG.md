@@ -9,6 +9,157 @@ underlying statistics. Each figure carries its own `published_date` and `retriev
 
 ## Unreleased
 
+### The data layer moves onto immigration system statistics, year ending September 2026, 2 December 2026
+
+**The Home Office published the year ending September 2026 release at 09:30 on 26 November 2026**,
+taken from `first_published_at`. It is one of the three cadenced releases the site promises to
+update within one month of. 34 published figures move, 5 unpublished reserve records move with them,
+6 were re-read and hold, 1 is held on the previous edition and described below, and both Home Office
+series are replaced whole under the single-vintage rule with no point revised.
+
+**Source and evidence.** Every value was read from the publisher's own tables or release pages by
+script, located by row and column label or by a sentence that occurs exactly once, so a shifted
+table throws rather than agreeing. The quotes are in
+`data/evidence/ho-immigration-stats-year-ending-september-2026.json`, one entry per figure plus
+three series blocks. Where a chapter states a figure and a table prints it, the two were compared
+and agree in every case.
+
+**Reconciliations that hold rather than being assumed**: grants plus refusals equals the decisions
+total; the four quarters of the Asy_D02 pivot reproduce the year's refusals, withdrawals and grants;
+enforced plus voluntary returns equals the stated returns total, and the three voluntary sub-rows
+sum to voluntary; the asylum-related enforced and voluntary sub-rows sum to the asylum-related
+total; the four family rows sum to family visas; and the four quarters of EUSS_QTR plus the stated
+automated grants equal the stated settled status total exactly, which they did not in the edition
+before.
+
+| Figure | Was | Now |
+| --- | --- | --- |
+| `asylum/asylum-applications` | 85,891 | 73,589 |
+| `asylum/asylum-claims-from-unaccompanied-children` | 4,275 | 3,921 |
+| `asylum/asylum-applications-main-applicants` | 69,848 | 59,828 |
+| `asylum/people-granted-protection-or-other-leave-at-initial-decision` | 42,394 | 34,891 |
+| `asylum/asylum-backlog-people-awaiting-an-initial-decision` | 40,168 | 40,887 |
+| `asylum/asylum-backlog-cases-awaiting-an-initial-decision` | 32,401 | 32,669 |
+| `asylum/small-boat-arrivals-latest-year` | 33,374 | 26,581 |
+| `asylum/detected-unauthorised-arrivals-latest-year` | 38,086 | 31,077 |
+| `asylum/people-in-receipt-of-asylum-support` | 93,293 | 93,453 |
+| `asylum/people-in-asylum-hotel-accommodation` | 16,021 | 13,185 |
+| `asylum/people-in-asylum-accommodation` | 89,089 | 89,132 |
+| `asylum/largest-nationality-claiming-asylum-pakistan` | 10% | 9% |
+| `asylum/ukraine-schemes-cumulative-out-of-country-visas-granted` | 290,044 | 294,269 |
+| `asylum/hong-kong-bn-visas-cumulative-grants-since-january-2021` | 187,552 | 189,347 |
+| `asylum/afghan-resettlement-programme-cumulative-arrivals` | 39,058 | 40,319 |
+| `asylum/total-people-resettled-latest-year` | 3,840 | 3,519 |
+| `asylum/returns-enforced-plus-voluntary` | 40,605 | 41,121 |
+| `asylum/returns-enforced` | 9,669 | 9,464 |
+| `asylum/returns-voluntary` | 30,936 | 31,657 |
+| `asylum/returns-refused-entry-at-port` | 18,646 | 18,409 |
+| `asylum/returns-asylum-related` | 12,568 | 13,039 |
+| `asylum/asylum-initial-decisions-total` | 115,872 | 95,927 |
+| `asylum/asylum-refusals` | 73,478 | 61,036 |
+| `asylum/asylum-withdrawals` | 16,265 | 13,272 |
+| `asylum/asylum-administrative-outcomes` | 2,347 | 1,934 |
+| `migration/sponsored-study-visas-granted` | 383,455 | 335,801 |
+| `migration/work-visas-granted` | 234,841 | 229,637 |
+| `migration/health-and-care-worker-visas-granted` | 7,228 | 6,725 |
+| `migration/family-visas-granted` | 57,590 | 55,687 |
+| `migration/visitor-visas-granted` | 2,185,158 | 2,240,271 |
+| `population/british-citizenship-grants` | 245,520 | 265,052 |
+| `population/british-citizenship-applications` | 315,224 | 319,759 |
+| `population/british-citizenship-applications-previous-year` | 270,254 | 273,505 |
+| `population/british-citizenship-grants-previous-year` | 257,070 | 240,239 |
+| `population/british-citizenship-grants-by-naturalisation` | 171,435 | 185,536 |
+| `population/british-citizenship-grants-by-registration` | 74,085 | 79,516 |
+| `population/settlement-grants` | 199,628 | 240,921 |
+| `population/eu-settlement-scheme-settled-status-grants` | 336,229 | 302,076 |
+| `migration/total-entry-clearance-visas-granted` | 727,487 (non-visitor or transit) | 691,583 (non-visit, a different definition) |
+
+**Re-read and unchanged**, with their citations moved to the new edition:
+`asylum/asylum-applications-2025` (101,911), `asylum/asylum-initial-decision-grant-rate` (38%),
+`asylum/asylum-backlog-2019` (51,228), `asylum/total-asylum-cases-in-the-casework-system` (224,742),
+`asylum/small-boat-arrivals-calendar-year-2025` (41,472), `asylum/small-boat-arrivals-peak`
+(45,774). All 48 series points were compared with the new table Asy_00a and none was revised.
+
+**The total of entry clearance visas changed definition, and the record follows the publisher.** The
+June edition stated 727,487 non-Visitor or Transit visas; this one states 691,583 non-visit visas,
+which leaves out visitor visas only. The record takes the new stated figure, its name and note say
+what changed, and the claim page that cites it says so in its text. That transit visas are now
+inside the total is read from table Vis_01, whose total less visitor visas alone equals the stated
+figure exactly; the Home Office does not say it in words. The two figures are on different
+definitions and the fall between them is not a change.
+
+**One record is held on the year ending June 2026 edition.** `asylum/asylum-backlog-peak` (175,457,
+June 2023) keeps its value and its citation, because that edition is the last whose release page
+states the figure; this edition's chapter says only that the queue is 77% below the peak level in
+June 2023. The figure still stands in this edition's data: the rows of the detailed dataset Asy_D03
+for 30 June 2023 sum to 175,457, the highest of its 66 quarter-ends. It shows as behind in `npm run
+check-releases`, which has no way to mark a record as deliberately held.
+
+**Things that changed shape, not only value.** The Pakistan share rounds to 9% from 10%: 6,737 of
+73,589 is 9.15%. The detected-arrivals total stays graded calculated, summed from the four IER_01
+cells, although the chapter states the same 31,077 in prose. The June chapter stated its 38,086 in
+prose too, so the record's old note, which called the total calculated and not published, was
+already wrong about that edition; the note is corrected, and on the owner's word the total stays graded calculated, this site's own sum.
+Settlement grants now declare tables Se_01 and Se_02: the total and the refugee row were read from
+Se_01, and Se_02 prints the same total. Citizenship grants and applications both rose, where in the
+June edition they moved in opposite directions, so the home page card no longer says they do. The
+cohort grant-rate range the Home Office states is now 17 to 29 percentage points for claims made
+from 2007 to 2020 and 8 to 9 points for 2021 or 2022, and table Asy_04's notes were renumbered. The
+work visas note no longer carries a main-applicant and dependant split, which neither the summary
+table nor the chapter prints.
+
+**Prose in the data layer that the release falsified, corrected with it**: four home page cards
+(asylum claims, asylum support, small boats, citizenship grants), three key caveats in `meta.json`,
+the source catalogue's latest-edition line, the envelope notes of the three theme files and the
+notes of both series files. The reference-periods table in `content/sources-and-method.md` moves to
+year ending September 2026 and 30 September 2026; its appeals row stays at 30 June 2026 because
+HMCTS publishes on its own cycle.
+
+**The period pass, on the owner's word the same day.** The build refused the update as first
+written: its period check found 20 sentences stating June 2026 beside a figure that now covers
+September. Each now names the period its figures cover, on `/asylum/`, `/migration/`, `/returns/`,
+`/sources-and-method/`, `/what-the-words-mean/` and five claim pages, and only the period words
+changed. Three sentences on `/asylum/` that the build cannot judge were recomputed from the Year
+ending September 2025 and 2026 columns of table Asy_00a: refusals are down 19% on the previous year
+where the page said up 23%, grants are down 40% where it said down 21%, and the first-decision queue
+is down 49% at 30 September 2026 where it said down 56% at 30 June. The three chart source links on
+`/asylum/` point at the September table, which the build also requires.
+
+**A second pass, for what the build cannot read.** The period check reads only sentences that say
+"year ending", "year to", "quarter to" or a lower-case "as at" with a day. Page prose naming the
+June period in any other form was found by search and moved the same way, period words only: claim
+front matter, stock dates written "at 30 June 2026", and the hand-written source paragraphs at the
+foot of claim pages, which now name the year ending September 2026 edition and its publication date,
+26 November 2026.
+
+**Some lines needed more than a period word and were reworded.** Sentences that gave the
+first-decision queue and the appeals queue one shared date now give each its own, 30 September 2026
+and 30 June 2026, as does the period field of the backlog claim. The hotels claim counted fifteen
+months between the end of the spending year and the accommodation count; at 30 September 2026 it is
+eighteen. The source paragraphs on two claim pages that also cover the backlog peak now name the
+September edition for the current figures and the June edition for the peak.
+
+**One claim page said asylum had not fallen, and claims have been falling since the June edition.**
+`/common-claims/falling-net-migration-means-asylum-is-shrinking/` argued that net migration fell while
+asylum claims stayed near their record. That holds through calendar year 2025, the second highest
+year in the series, and stopped being the whole picture with this edition: 73,589 claims in the year
+ending September 2026 is a third fewer than the 109,662 of the year before. Six sentences now say
+so: the short answer, the two that introduce the claims figures, the one on why the first-decision
+queue fell (most of that fall, not all of it, came while claims were near their record), the closing
+line of the section on what shrank, and the sentence on which periods the argument rests on. The
+verdict is unchanged: the fall in claims came later than the fall in net migration, the appeals
+queue grew, and one series still cannot be read off the other.
+
+**Eight attributed comparisons now carry the publisher's words; the rest do not yet.** For these,
+the evidence file holds the sentence or table
+cell under a `supporting` key on that figure's entry: the citizenship applications record high, the
+first-decision queue's 49% and 77%, the main applicants' fall of 33%, the work visa and settlement
+comparisons, the top six nationalities and the two that rose, the detected-arrivals total in prose,
+and the Vis_01 total of 2,931,854, visitor visas of 2,240,271 and transit visas of 19,415 behind the
+reading that transit visas are now inside the visa total. `npm run check-evidence` does not read
+`supporting`; each quote was lifted by script from the fetched table or chapter. The visa claim page
+now says the transit reading is this site's, as the record's note does.
+
 ### Asylum appeals moved to April to June 2026, 3 November 2026
 
 **A new edition, read 54 days after it was published and 24 days after this site's own one-month

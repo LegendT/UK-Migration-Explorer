@@ -1,0 +1,558 @@
+{
+  "figures": [
+    {
+      "ref": "asylum/asylum-applications",
+      "previous_value": 85891,
+      "value": 73589,
+      "source_url": "https://assets.publishing.service.gov.uk/media/6afd7ccf2ee8ec8187b5700c/asylum-summary-sep-2026-tables.ods",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Asy_00a",
+      "quote": "People claiming asylum, Year ending September 2026: 73,589"
+    },
+    {
+      "ref": "asylum/asylum-applications-2025",
+      "previous_value": 101911,
+      "value": 101911,
+      "source_url": "https://assets.publishing.service.gov.uk/media/6afd7ccf2ee8ec8187b5700c/asylum-summary-sep-2026-tables.ods",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Asy_00a",
+      "quote": "People claiming asylum, 2025: 101,911"
+    },
+    {
+      "ref": "asylum/asylum-claims-from-unaccompanied-children",
+      "previous_value": 4275,
+      "value": 3921,
+      "source_url": "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-september-2026/how-many-people-claim-asylum-in-the-uk",
+      "fetched_at": "2026-12-02",
+      "quote": "In the YE September 2026, 5% of claims (3,921) were from unaccompanied asylum-seeking children (UASC)."
+    },
+    {
+      "ref": "asylum/asylum-applications-main-applicants",
+      "previous_value": 69848,
+      "value": 59828,
+      "source_url": "https://assets.publishing.service.gov.uk/media/6afd7ccf2ee8ec8187b5700c/asylum-summary-sep-2026-tables.ods",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Asy_01a",
+      "quote": "Main applicants, Year ending September 2026: 59,828",
+      "supporting": [
+        {
+          "source_url": "https://assets.publishing.service.gov.uk/media/6afd7ccf2ee8ec8187b5700c/asylum-summary-sep-2026-tables.ods",
+          "table_reference": "Asy_01a",
+          "quote": "Main applicants, Percentage change in the latest year (%): -33%"
+        }
+      ]
+    },
+    {
+      "ref": "asylum/asylum-initial-decision-grant-rate",
+      "previous_value": 38,
+      "value": 38,
+      "source_url": "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-september-2026/how-many-people-are-granted-asylum-in-the-uk",
+      "fetched_at": "2026-12-02",
+      "quote": "Figure 2 shows that the grant rate was 38% in YE September 2026. This was lower than the previous year (45% in YE September 2025), and substantially below the peak grant rate of 77% in the YE September 2022."
+    },
+    {
+      "ref": "asylum/people-granted-protection-or-other-leave-at-initial-decision",
+      "previous_value": 42394,
+      "value": 34891,
+      "source_url": "https://assets.publishing.service.gov.uk/media/6afd7ccf2ee8ec8187b5700c/asylum-summary-sep-2026-tables.ods",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Asy_00a",
+      "quote": "Grants of protection or other leave, Year ending September 2026: 34,891"
+    },
+    {
+      "ref": "asylum/asylum-backlog-people-awaiting-an-initial-decision",
+      "previous_value": 40168,
+      "value": 40887,
+      "source_url": "https://assets.publishing.service.gov.uk/media/6afd7ccf2ee8ec8187b5700c/asylum-summary-sep-2026-tables.ods",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Asy_00a",
+      "quote": "People awaiting an initial decision, Year ending September 2026: 40,887",
+      "supporting": [
+        {
+          "source_url": "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-september-2026/how-many-people-are-in-the-uk-asylum-system",
+          "quote": "At the end of September 2026 there were 40,887 people (relating to 32,669 cases) awaiting an initial decision, 49% fewer than a year prior and 77% below the peak level in June 2023."
+        }
+      ]
+    },
+    {
+      "ref": "asylum/asylum-backlog-cases-awaiting-an-initial-decision",
+      "previous_value": 32401,
+      "value": 32669,
+      "source_url": "https://assets.publishing.service.gov.uk/media/6afd7ccf2ee8ec8187b5700c/asylum-summary-sep-2026-tables.ods",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Asy_00a",
+      "quote": "Cases awaiting an initial decision, Year ending September 2026: 32,669"
+    },
+    {
+      "ref": "asylum/asylum-backlog-2019",
+      "previous_value": 51228,
+      "value": 51228,
+      "source_url": "https://assets.publishing.service.gov.uk/media/6afd7ccf2ee8ec8187b5700c/asylum-summary-sep-2026-tables.ods",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Asy_00a",
+      "quote": "People awaiting an initial decision, 2019: 51,228"
+    },
+    {
+      "ref": "asylum/total-asylum-cases-in-the-casework-system",
+      "previous_value": 224742,
+      "value": 224742,
+      "source_url": "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-september-2026/how-many-people-are-in-the-uk-asylum-system",
+      "fetched_at": "2026-12-02",
+      "quote": "The number of cases in the asylum system increased more than fourfold over the decade to June 2024, from 55,814 at the end of June 2014 to 224,742 at the end of June 2024 (as shown in Figure 2)."
+    },
+    {
+      "ref": "asylum/small-boat-arrivals-calendar-year-2025",
+      "previous_value": 41472,
+      "value": 41472,
+      "source_url": "https://assets.publishing.service.gov.uk/media/6afd7e58df17de35d3a44e62/illegal-entry-routes-to-the-uk-summary-sep-2026-tables.ods",
+      "fetched_at": "2026-12-02",
+      "table_reference": "IER_01",
+      "quote": "Small boat arrivals, 2025: 41,472"
+    },
+    {
+      "ref": "asylum/small-boat-arrivals-peak",
+      "previous_value": 45774,
+      "value": 45774,
+      "source_url": "https://assets.publishing.service.gov.uk/media/6afd7e58df17de35d3a44e62/illegal-entry-routes-to-the-uk-summary-sep-2026-tables.ods",
+      "fetched_at": "2026-12-02",
+      "table_reference": "IER_01",
+      "quote": "Small boat arrivals, 2022[Note 8]: 45,774"
+    },
+    {
+      "ref": "asylum/small-boat-arrivals-latest-year",
+      "previous_value": 33374,
+      "value": 26581,
+      "source_url": "https://assets.publishing.service.gov.uk/media/6afd7e58df17de35d3a44e62/illegal-entry-routes-to-the-uk-summary-sep-2026-tables.ods",
+      "fetched_at": "2026-12-02",
+      "table_reference": "IER_01",
+      "quote": "Small boat arrivals, Year ending September 2026: 26,581"
+    },
+    {
+      "ref": "asylum/detected-unauthorised-arrivals-latest-year",
+      "previous_value": 38086,
+      "value": 31077,
+      "fetched_at": "2026-12-02",
+      "derivation": "26,581 small boat arrivals plus 2,107 inadequately documented air arrivals plus 2,098 recorded detections in the UK plus 291 recorded detections at UK ports, all four the Year ending September 2026 column of table IER_01, which prints no total row. The chapter states the same total, 31,077, in prose.",
+      "components": [
+        {
+          "value": 26581,
+          "source_url": "https://assets.publishing.service.gov.uk/media/6afd7e58df17de35d3a44e62/illegal-entry-routes-to-the-uk-summary-sep-2026-tables.ods",
+          "quote": "Small boat arrivals, Year ending September 2026: 26,581"
+        },
+        {
+          "value": 2107,
+          "source_url": "https://assets.publishing.service.gov.uk/media/6afd7e58df17de35d3a44e62/illegal-entry-routes-to-the-uk-summary-sep-2026-tables.ods",
+          "quote": "Inadequately documented air arrivals, Year ending September 2026: 2,107"
+        },
+        {
+          "value": 2098,
+          "source_url": "https://assets.publishing.service.gov.uk/media/6afd7e58df17de35d3a44e62/illegal-entry-routes-to-the-uk-summary-sep-2026-tables.ods",
+          "quote": "Recorded detections in the UK, Year ending September 2026: 2,098"
+        },
+        {
+          "value": 291,
+          "source_url": "https://assets.publishing.service.gov.uk/media/6afd7e58df17de35d3a44e62/illegal-entry-routes-to-the-uk-summary-sep-2026-tables.ods",
+          "quote": "Recorded detections at UK ports, Year ending September 2026: 291"
+        }
+      ],
+      "supporting": [
+        {
+          "source_url": "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-september-2026/how-many-people-come-to-the-uk-via-illegal-entry-routes",
+          "quote": "In the YE September 2026, there were 31,077 people detected arriving via illegal entry routes, 39% fewer than in the YE September 2025 (51,244) and the lowest since the YE September 2021 (26,761). People arriving via small boat (26,581) accounted for 86% of these arrivals"
+        }
+      ]
+    },
+    {
+      "ref": "asylum/people-in-receipt-of-asylum-support",
+      "previous_value": 93293,
+      "value": 93453,
+      "source_url": "https://assets.publishing.service.gov.uk/media/6afd7ccf2ee8ec8187b5700c/asylum-summary-sep-2026-tables.ods",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Asy_00a",
+      "quote": "Asylum seekers in receipt of support, Year ending September 2026: 93,453"
+    },
+    {
+      "ref": "asylum/people-in-asylum-hotel-accommodation",
+      "previous_value": 16021,
+      "value": 13185,
+      "source_url": "https://assets.publishing.service.gov.uk/media/6afd7ccf2ee8ec8187b5700c/asylum-summary-sep-2026-tables.ods",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Asy_00a",
+      "quote": "Of which accommodated in hotels, Year ending September 2026: 13,185"
+    },
+    {
+      "ref": "asylum/people-in-asylum-accommodation",
+      "previous_value": 89089,
+      "value": 89132,
+      "fetched_at": "2026-12-02",
+      "derivation": "13,185 in hotel accommodation plus 75,947 in non-hotel accommodation, both stated on the release page for the end of September 2026. The Home Office publishes no combined accommodation total.",
+      "components": [
+        {
+          "value": 13185,
+          "source_url": "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-september-2026/how-many-people-are-in-the-uk-asylum-system",
+          "quote": "13,185 (14%) were in hotel accommodation, 23,088 (64%) fewer than at the end of September 2025, and 42,833 (76%) fewer than the peak of 56,018 at the end of September 2023"
+        },
+        {
+          "value": 75947,
+          "source_url": "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-september-2026/how-many-people-are-in-the-uk-asylum-system",
+          "quote": "75,947 (81%) were in non-hotel accommodation, such as dispersal, 4,135 (6%) more than at the end of September 2025"
+        }
+      ]
+    },
+    {
+      "ref": "asylum/largest-nationality-claiming-asylum-pakistan",
+      "previous_value": 10,
+      "value": 9,
+      "fetched_at": "2026-12-02",
+      "derivation": "Pakistan 6,737 people claiming asylum divided by the 73,589 total, both printed in the Year ending September 2026 column of table Asy_01b: 9.1549%, which the record rounds to 9%. The Home Office states no share for any single nationality in that period.",
+      "components": [
+        {
+          "value": 6737,
+          "source_url": "https://assets.publishing.service.gov.uk/media/6afd7ccf2ee8ec8187b5700c/asylum-summary-sep-2026-tables.ods",
+          "quote": "Pakistan, Year ending September 2026: 6,737"
+        },
+        {
+          "value": 73589,
+          "source_url": "https://assets.publishing.service.gov.uk/media/6afd7ccf2ee8ec8187b5700c/asylum-summary-sep-2026-tables.ods",
+          "quote": "Total, Year ending September 2026: 73,589"
+        }
+      ],
+      "supporting": [
+        {
+          "source_url": "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-september-2026/how-many-people-claim-asylum-in-the-uk",
+          "quote": "These nationalities (Pakistan, Sudan, Bangladesh, Iran, Eritrea and Afghanistan) together represented almost half (45%) of claimants in the YE September 2026."
+        },
+        {
+          "source_url": "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-september-2026/how-many-people-claim-asylum-in-the-uk",
+          "quote": "Within the top 20 nationalities claiming asylum in the year ending September 2026, only 2 nationalities saw increases in the number of people claiming asylum."
+        },
+        {
+          "source_url": "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-september-2026/how-many-people-claim-asylum-in-the-uk",
+          "quote": "Claims from Somalian nationals rose 5% while claims from Nigerian nationals rose 8%."
+        }
+      ]
+    },
+    {
+      "ref": "asylum/ukraine-schemes-cumulative-out-of-country-visas-granted",
+      "previous_value": 290044,
+      "value": 294269,
+      "source_url": "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-september-2026/how-many-people-come-to-the-uk-via-safe-and-legal-humanitarian-routes",
+      "fetched_at": "2026-12-02",
+      "quote": "There were 15,711 grants of out-of-country visas under the Ukraine Schemes in the YE September 2026 (a 6% increase compared to the previous year), bringing the total grants to 294,269 visas since the schemes opened in March 2022."
+    },
+    {
+      "ref": "asylum/hong-kong-bn-visas-cumulative-grants-since-january-2021",
+      "previous_value": 187552,
+      "value": 189347,
+      "source_url": "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-september-2026/how-many-people-come-to-the-uk-via-safe-and-legal-humanitarian-routes",
+      "fetched_at": "2026-12-02",
+      "quote": "There were 5,146 grants of BN(O) visas in the YE September 2026, bringing the total number of grants to 189,347 since the scheme opened."
+    },
+    {
+      "ref": "asylum/afghan-resettlement-programme-cumulative-arrivals",
+      "previous_value": 39058,
+      "value": 40319,
+      "source_url": "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-september-2026/how-many-people-come-to-the-uk-via-safe-and-legal-humanitarian-routes",
+      "fetched_at": "2026-12-02",
+      "quote": "Since the first arrivals in 2021, the Afghan Resettlement Programme has resettled a total of 40,319 people."
+    },
+    {
+      "ref": "asylum/total-people-resettled-latest-year",
+      "previous_value": 3840,
+      "value": 3519,
+      "source_url": "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-september-2026/how-many-people-come-to-the-uk-via-safe-and-legal-humanitarian-routes",
+      "fetched_at": "2026-12-02",
+      "quote": "There were 3,519 people resettled in the YE September 2026. This is 52% fewer than the YE September 2025. Of those resettled in the YE September 2026, 88% (3,101) arrived through the Afghan Resettlement Programme (ARP); the remaining 12% (418) arrived through either the UK Resettlement Scheme or the Mandate Scheme."
+    },
+    {
+      "ref": "asylum/returns-enforced-plus-voluntary",
+      "previous_value": 40605,
+      "value": 41121,
+      "source_url": "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-september-2026/how-many-people-are-returned-from-the-uk",
+      "fetched_at": "2026-12-02",
+      "quote": "There were 41,121 enforced and voluntary returns in the YE September 2026, a 7% increase on the 38,453 returns in the previous year. Around three-quarters (77%) returned voluntarily and around one-quarter (23%) were enforced returns. There were an additional 18,409 people refused entry on arrival and subsequently departed (‘port returns’)."
+    },
+    {
+      "ref": "asylum/returns-enforced",
+      "previous_value": 9669,
+      "value": 9464,
+      "source_url": "https://assets.publishing.service.gov.uk/media/6b0473d3992d28898996bcb3/returns-summary-sep-2026-tables.ods",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Ret_01",
+      "quote": "Enforced returns, total, year ending September 2026 [p]: 9,464"
+    },
+    {
+      "ref": "asylum/returns-voluntary",
+      "previous_value": 30936,
+      "value": 31657,
+      "source_url": "https://assets.publishing.service.gov.uk/media/6b0473d3992d28898996bcb3/returns-summary-sep-2026-tables.ods",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Ret_01",
+      "quote": "Voluntary returns, total, year ending September 2026 [p]: 31,657"
+    },
+    {
+      "ref": "asylum/returns-refused-entry-at-port",
+      "previous_value": 18646,
+      "value": 18409,
+      "source_url": "https://assets.publishing.service.gov.uk/media/6b0473d3992d28898996bcb3/returns-summary-sep-2026-tables.ods",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Ret_01",
+      "quote": "Refused entry at port and subsequently departed, total, year ending September 2026 [p]: 18,409"
+    },
+    {
+      "ref": "asylum/returns-asylum-related",
+      "previous_value": 12568,
+      "value": 13039,
+      "source_url": "https://assets.publishing.service.gov.uk/media/6afd7ccf2ee8ec8187b5700c/asylum-summary-sep-2026-tables.ods",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Asy_00a",
+      "quote": "Asylum-related returns, Year ending September 2026: 13,039"
+    },
+    {
+      "ref": "asylum/asylum-initial-decisions-total",
+      "previous_value": 115872,
+      "value": 95927,
+      "source_url": "https://assets.publishing.service.gov.uk/media/6afd7ccf2ee8ec8187b5700c/asylum-summary-sep-2026-tables.ods",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Asy_00a",
+      "quote": "People receiving initial decisions, Year ending September 2026: 95,927"
+    },
+    {
+      "ref": "asylum/asylum-refusals",
+      "previous_value": 73478,
+      "value": 61036,
+      "source_url": "https://assets.publishing.service.gov.uk/media/6afd7ccf2ee8ec8187b5700c/asylum-summary-sep-2026-tables.ods",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Asy_00a",
+      "quote": "Refusals, Year ending September 2026: 61,036"
+    },
+    {
+      "ref": "asylum/asylum-withdrawals",
+      "previous_value": 16265,
+      "value": 13272,
+      "source_url": "https://assets.publishing.service.gov.uk/media/6afd7ccf2ee8ec8187b5700c/asylum-summary-sep-2026-tables.ods",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Asy_00a",
+      "quote": "Withdrawals, Year ending September 2026: 13,272"
+    },
+    {
+      "ref": "asylum/asylum-administrative-outcomes",
+      "previous_value": 2347,
+      "value": 1934,
+      "fetched_at": "2026-12-02",
+      "derivation": "802 plus 359 plus 347 plus 426, the four quarters of the year ending September 2026 in the Asy_D02 pivot. The Home Office publishes no year-ending total for this row.",
+      "components": [
+        {
+          "value": 802,
+          "source_url": "https://assets.publishing.service.gov.uk/media/6afd7a71f24e0dfc46aa7f73/asylum-claims-datasets-sep-2026.xlsx",
+          "quote": "Administrative Outcome, 2025 Q4: 802"
+        },
+        {
+          "value": 359,
+          "source_url": "https://assets.publishing.service.gov.uk/media/6afd7a71f24e0dfc46aa7f73/asylum-claims-datasets-sep-2026.xlsx",
+          "quote": "Administrative Outcome, 2026 Q1: 359"
+        },
+        {
+          "value": 347,
+          "source_url": "https://assets.publishing.service.gov.uk/media/6afd7a71f24e0dfc46aa7f73/asylum-claims-datasets-sep-2026.xlsx",
+          "quote": "Administrative Outcome, 2026 Q2: 347"
+        },
+        {
+          "value": 426,
+          "source_url": "https://assets.publishing.service.gov.uk/media/6afd7a71f24e0dfc46aa7f73/asylum-claims-datasets-sep-2026.xlsx",
+          "quote": "Administrative Outcome, 2026 Q3: 426"
+        }
+      ]
+    },
+    {
+      "ref": "migration/sponsored-study-visas-granted",
+      "previous_value": 383455,
+      "value": 335801,
+      "source_url": "https://assets.publishing.service.gov.uk/media/6afd7fb1df17de35d3a44e69/visas-summary-sep-2026-tables.ods",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Vis_01",
+      "quote": "Sponsored study, Year ending September 2026: 335,801"
+    },
+    {
+      "ref": "migration/work-visas-granted",
+      "previous_value": 234841,
+      "value": 229637,
+      "source_url": "https://assets.publishing.service.gov.uk/media/6afd7fb1df17de35d3a44e69/visas-summary-sep-2026-tables.ods",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Vis_01",
+      "quote": "Work visas, Year ending September 2026: 229,637",
+      "supporting": [
+        {
+          "source_url": "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-september-2026/why-do-people-come-to-the-uk-work",
+          "quote": "There were 229,637 Work visas granted (including dependants) in the YE September 2026, a fall of 16% compared to the previous year and 63% fewer than the YE December 2023 when the number of work visas peaked."
+        }
+      ]
+    },
+    {
+      "ref": "migration/health-and-care-worker-visas-granted",
+      "previous_value": 7228,
+      "value": 6725,
+      "source_url": "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-september-2026/why-do-people-come-to-the-uk-work",
+      "fetched_at": "2026-12-02",
+      "quote": "The number of Health and Care Worker visas granted has fallen by 44% to 30,773 in the YE September 2026, of which main applicants fell 59% to 6,725 and dependants fell 38% to 24,048."
+    },
+    {
+      "ref": "migration/family-visas-granted",
+      "previous_value": 57590,
+      "value": 55687,
+      "source_url": "https://assets.publishing.service.gov.uk/media/6afd7fb1df17de35d3a44e69/visas-summary-sep-2026-tables.ods",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Vis_01",
+      "quote": "Family visas, Year ending September 2026: 55,687"
+    },
+    {
+      "ref": "migration/visitor-visas-granted",
+      "previous_value": 2185158,
+      "value": 2240271,
+      "source_url": "https://assets.publishing.service.gov.uk/media/6afd7fb1df17de35d3a44e69/visas-summary-sep-2026-tables.ods",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Vis_01",
+      "quote": "Visitor visas, Year ending September 2026: 2,240,271"
+    },
+    {
+      "ref": "population/british-citizenship-grants",
+      "previous_value": 245520,
+      "value": 265052,
+      "source_url": "https://assets.publishing.service.gov.uk/media/6afd7d332ee8ec8187b5700e/citizenship-summary-sep-2026-tables.ods",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Cit_01",
+      "quote": "Total grants, Year ending September 2026: 265,052"
+    },
+    {
+      "ref": "population/british-citizenship-applications",
+      "previous_value": 315224,
+      "value": 319759,
+      "source_url": "https://assets.publishing.service.gov.uk/media/6afd7d332ee8ec8187b5700e/citizenship-summary-sep-2026-tables.ods",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Cit_01",
+      "quote": "Total applications, Year ending September 2026: 319,759",
+      "supporting": [
+        {
+          "source_url": "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-september-2026/how-many-citizenship-grants-have-been-issued-in-the-uk",
+          "quote": "Applications for British citizenship also increased, reaching a record high of 319,759 in the YE September 2026, up 17% from the previous year"
+        }
+      ]
+    },
+    {
+      "ref": "population/british-citizenship-applications-previous-year",
+      "previous_value": 270254,
+      "value": 273505,
+      "source_url": "https://assets.publishing.service.gov.uk/media/6afd7d332ee8ec8187b5700e/citizenship-summary-sep-2026-tables.ods",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Cit_01",
+      "quote": "Total applications, Year ending September 2025: 273,505"
+    },
+    {
+      "ref": "population/british-citizenship-grants-previous-year",
+      "previous_value": 257070,
+      "value": 240239,
+      "source_url": "https://assets.publishing.service.gov.uk/media/6afd7d332ee8ec8187b5700e/citizenship-summary-sep-2026-tables.ods",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Cit_01",
+      "quote": "Total grants, Year ending September 2025: 240,239"
+    },
+    {
+      "ref": "population/british-citizenship-grants-by-naturalisation",
+      "previous_value": 171435,
+      "value": 185536,
+      "source_url": "https://assets.publishing.service.gov.uk/media/6afd7d332ee8ec8187b5700e/citizenship-summary-sep-2026-tables.ods",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Cit_01",
+      "quote": "Naturalisation grants, Year ending September 2026: 185,536"
+    },
+    {
+      "ref": "population/british-citizenship-grants-by-registration",
+      "previous_value": 74085,
+      "value": 79516,
+      "source_url": "https://assets.publishing.service.gov.uk/media/6afd7d332ee8ec8187b5700e/citizenship-summary-sep-2026-tables.ods",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Cit_01",
+      "quote": "Registration grants, Year ending September 2026: 79,516"
+    },
+    {
+      "ref": "population/settlement-grants",
+      "previous_value": 199628,
+      "value": 240921,
+      "source_url": "https://assets.publishing.service.gov.uk/media/6b06ff961467fac8f01bd6fc/settlement-summary-sep-2026-tables.ods",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Se_01",
+      "quote": "Total Grants of settlement, Year ending September 2026: 240,921",
+      "supporting": [
+        {
+          "source_url": "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-september-2026/how-many-indefinite-leave-settlement-and-euss-settled-status-grants-have-been-issued-in-the-uk",
+          "quote": "In the YE September 2026, there were 240,921 settlement grants, an increase of 53% compared with the previous year and the highest annual total since the YE September 2010."
+        }
+      ]
+    },
+    {
+      "ref": "population/eu-settlement-scheme-settled-status-grants",
+      "previous_value": 336229,
+      "value": 302076,
+      "source_url": "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-september-2026/how-many-indefinite-leave-settlement-and-euss-settled-status-grants-have-been-issued-in-the-uk",
+      "fetched_at": "2026-12-02",
+      "quote": "There were 302,076 settled status grants in the YE September 2026, a fall of 8% from the YE September 2025, with most granted to individuals previously holding pre-settled status."
+    },
+    {
+      "ref": "migration/total-entry-clearance-visas-granted",
+      "previous_value": 727487,
+      "value": 691583,
+      "source_url": "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-september-2026/how-many-people-come-to-the-uk-each-year",
+      "fetched_at": "2026-12-02",
+      "quote": "There were 691,583 non-visit visas granted in the YE September 2026, 19% fewer than the previous year. The total is made up of Study (including both sponsored and short-term study) (338,019), Work (229,637), Family (55,687) and Other (68,240) visas.",
+      "supporting": [
+        {
+          "source_url": "https://assets.publishing.service.gov.uk/media/6afd7fb1df17de35d3a44e69/visas-summary-sep-2026-tables.ods",
+          "table_reference": "Vis_01",
+          "quote": "Total entry clearance visas, Year ending September 2026: 2,931,854"
+        },
+        {
+          "source_url": "https://assets.publishing.service.gov.uk/media/6afd7fb1df17de35d3a44e69/visas-summary-sep-2026-tables.ods",
+          "table_reference": "Vis_01",
+          "quote": "Visitor visas, Year ending September 2026: 2,240,271"
+        },
+        {
+          "source_url": "https://assets.publishing.service.gov.uk/media/6afd7fb1df17de35d3a44e69/visas-summary-sep-2026-tables.ods",
+          "table_reference": "Vis_01",
+          "quote": "Transit visas, Year ending September 2026: 19,415"
+        }
+      ]
+    }
+  ],
+  "series": [
+    {
+      "file": "asylumApplicationsTimeseries.json",
+      "block": "primary",
+      "previous_vintage": "2026-08-27",
+      "vintage": "2026-11-26",
+      "points": 16,
+      "source_url": "https://assets.publishing.service.gov.uk/media/6afd7ccf2ee8ec8187b5700c/asylum-summary-sep-2026-tables.ods",
+      "fetched_at": "2026-12-02",
+      "quote": "People claiming asylum, 2010: 22,644 ... People claiming asylum, 2025: 101,911"
+    },
+    {
+      "file": "asylumBacklogTimeseries.json",
+      "block": "primary",
+      "previous_vintage": "2026-08-27",
+      "vintage": "2026-11-26",
+      "points": 16,
+      "source_url": "https://assets.publishing.service.gov.uk/media/6afd7ccf2ee8ec8187b5700c/asylum-summary-sep-2026-tables.ods",
+      "fetched_at": "2026-12-02",
+      "quote": "People awaiting an initial decision, 2010: 7,240 ... People awaiting an initial decision, 2025: 64,426"
+    },
+    {
+      "file": "asylumBacklogTimeseries.json",
+      "block": "alternate_basis",
+      "previous_vintage": "2026-08-27",
+      "vintage": "2026-11-26",
+      "points": 16,
+      "source_url": "https://assets.publishing.service.gov.uk/media/6afd7ccf2ee8ec8187b5700c/asylum-summary-sep-2026-tables.ods",
+      "fetched_at": "2026-12-02",
+      "quote": "Cases awaiting an initial decision, 2010: 5,978 ... Cases awaiting an initial decision, 2025: 48,723"
+    }
+  ]
+}
