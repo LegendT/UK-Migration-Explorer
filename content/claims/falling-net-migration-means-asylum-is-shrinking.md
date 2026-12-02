@@ -3,8 +3,8 @@ id: falling-net-migration-means-asylum-is-shrinking
 claim: Falling net migration means the asylum system is shrinking.
 short_answer: >-
   No. They are different systems, measured differently, and they have not moved together.
-  Net migration has fallen a long way since its peak, while asylum claims stayed near their
-  record. One queue inside the asylum system did shrink; the appeals queue behind it grew.
+  Net migration fell by most of its value while asylum claims stayed near their record, and
+  claims fell only later. One queue inside the asylum system did shrink; the appeals queue behind it grew.
 direction: pro-migration
 error_type: one series read as a proxy for another
 last_reviewed: 2026-08-04
@@ -35,10 +35,10 @@ ending December 2025, against {{migration/net-migration-2}} the year before, and
 twelve-month window from the latest figure, so the gap between them is not a like-for-like
 change, but the direction is not in doubt.
 
-Asylum did not fall with it. {{asylum/asylum-applications-2025}} people claimed asylum in
+Asylum claims did not fall with it. {{asylum/asylum-applications-2025}} people claimed asylum in
 calendar year 2025, the second highest figure in the calendar-year series this site holds,
-behind 2024 alone. On the year ending June 2026, the measure the rest of this site uses,
-the figure is {{asylum/asylum-applications}}.
+behind 2024 alone. They fell later: on the year ending September 2026, the measure the rest of
+this site uses, the figure is {{asylum/asylum-applications}}, a third fewer than in the year before.
 
 So over the period in which net migration fell by most of its value, asylum claims stayed
 near their record. The two series are not tracking each other, and one of them cannot be
@@ -71,8 +71,8 @@ The queue of people waiting for a first decision stands at
 {{asylum/asylum-backlog-people-awaiting-an-initial-decision}}, and the chart on the
 [asylum page](/asylum/) shows it well below where it stood in 2022.
 
-That fall is real, and it is not what the claim describes. It happened while claims stayed
-near their record, so arithmetically it came from people leaving the queue faster than they
+That fall is real, and it is not what the claim describes. Most of it happened while claims stayed
+near their record, so arithmetically that part came from people leaving the queue faster than they
 joined it rather than from fewer people claiming. **Decisions are the largest of those routes
 and not the only one**: withdrawals and administrative outcomes leave the queue too, and the
 [asylum page](/asylum/) shows both sitting outside the decisions total rather than inside it,
@@ -83,8 +83,8 @@ the appeals queue stood at {{asylum/asylum-appeals-backlog}} at 30 June 2026, ag
 produces a refusal that can be appealed, and the appeal is a queue of its own.
 
 **So the claim reaches a partly correct conclusion by invalid reasoning**, which is the case
-this site finds hardest to write about and the one most worth writing. One queue shrank. The
-system did not, and net migration is not why.
+this site finds hardest to write about and the one most worth writing. One queue shrank, and
+claims later fell. The appeals queue grew, and net migration is not why.
 
 ## The mirror claim fails too
 
@@ -109,7 +109,7 @@ development. ONS advises that estimates either side of June 2021 are not directl
 because the method used to produce them changed.
 
 Asylum applications and the initial-decision queue: Home Office, immigration system
-statistics, year ending June 2026, published 27 August 2026, on the
+statistics, year ending September 2026, published 26 November 2026, on the
 [people basis](/what-the-words-mean/#people-and-cases), main applicants plus dependants.
 
 Appeals: HM Courts and Tribunals Service / Ministry of Justice tribunals statistics. A
@@ -118,9 +118,10 @@ different publisher on a different cycle, and provisional.
 **This page compares periods that do not line up, and says so rather than hiding it.** The net
 migration peak is a year ending March; the latest net migration figure is a year ending
 December; the asylum applications figure is a calendar year; the queues are point-in-time
-stocks, both at 30 June 2026 but each on its own publisher's cycle. None of those can be
-subtracted from another. The argument here does not need them to be: it needs only that one series fell steeply while the other did not,
-which holds on any of the periods available.
+stocks, the first-decision queue at 30 September 2026 and the appeals queue at 30 June 2026,
+each on its own publisher's cycle. None of those can be
+subtracted from another. The argument here does not need them to be: it needs only that net migration fell steeply while asylum claims stayed near their record,
+which holds through calendar year 2025; claims fell in a later period.
 
 **On selection.** This site checks propositions that circulate rather than quotations
 attributed to particular people, as the [style guide](/style-guide/) sets out. This

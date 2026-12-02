@@ -25,13 +25,13 @@ layout: claim.njk
 permalink: /common-claims/small-boat-arrivals-are-the-whole-asylum-system/
 order: 11
 suppressPageHeader: true
-period: year ending June 2026
+period: year ending September 2026
 source: Home Office
 ---
 
 ## What the data says
 
-**Two figures, one year, one publisher.** In the year ending June 2026 there were
+**Two figures, one year, one publisher.** In the year ending September 2026 there were
 {{asylum/small-boat-arrivals-latest-year}}
 [small boat arrivals](/what-the-words-mean/#small-boat-arrivals) and
 {{asylum/asylum-applications}} people
@@ -108,12 +108,12 @@ choosing which denominator goes unmentioned.
 
 Small boat arrivals, detected unauthorised arrivals, asylum claims, initial decisions, asylum
 support, asylum-related returns and resettlement: Home Office, immigration system statistics,
-year ending June 2026, published 27 August 2026. Appeals: HM Courts and Tribunals Service and
+year ending September 2026, published 26 November 2026. Appeals: HM Courts and Tribunals Service and
 the Ministry of Justice, as at 30 June 2026, a different publisher on a different cycle.
 
 **This site sums one of the figures on this page rather than reading a published total**, and
 its record says so: the detected unauthorised arrivals total, because table IER_01 prints each
-method of entry for the year ending June 2026 but no total row. The year-ending small boat
+method of entry for the year ending September 2026 but no total row. The year-ending small boat
 figure was summed the same way until 27 August 2026, when the Home Office began printing it.
 
 **This page does not divide one of these figures by another.** The share of asylum claims made
