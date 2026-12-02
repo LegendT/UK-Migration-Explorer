@@ -99,7 +99,7 @@ check-releases`, which has no way to mark a record as deliberately held.
 73,589 is 9.15%. The detected-arrivals total stays graded calculated, summed from the four IER_01
 cells, although the chapter states the same 31,077 in prose. The June chapter stated its 38,086 in
 prose too, so the record's old note, which called the total calculated and not published, was
-already wrong about that edition; the note is corrected and the grade is left for a decision.
+already wrong about that edition; the note is corrected, and on the owner's word the total stays graded calculated, this site's own sum.
 Settlement grants now declare tables Se_01 and Se_02: the total and the refugee row were read from
 Se_01, and Se_02 prints the same total. Citizenship grants and applications both rose, where in the
 June edition they moved in opposite directions, so the home page card no longer says they do. The
@@ -139,8 +139,8 @@ months between the end of the spending year and the accommodation count; at 30 S
 eighteen. The source paragraphs on two claim pages that also cover the backlog peak now name the
 September edition for the current figures and the June edition for the peak.
 
-**One claim page said asylum had not fallen, and on this edition it has.**
-`/claims/falling-net-migration-means-asylum-is-shrinking/` argued that net migration fell while
+**One claim page said asylum had not fallen, and claims have been falling since the June edition.**
+`/common-claims/falling-net-migration-means-asylum-is-shrinking/` argued that net migration fell while
 asylum claims stayed near their record. That holds through calendar year 2025, the second highest
 year in the series, and stopped being the whole picture with this edition: 73,589 claims in the year
 ending September 2026 is a third fewer than the 109,662 of the year before. Six sentences now say
@@ -150,8 +150,8 @@ line of the section on what shrank, and the sentence on which periods the argume
 verdict is unchanged: the fall in claims came later than the fall in net migration, the appeals
 queue grew, and one series still cannot be read off the other.
 
-**Attributed comparisons now carry the publisher's words.** Where a note or a dashboard card says
-the Home Office states, calls or compares something, the evidence file holds the sentence or table
+**Eight attributed comparisons now carry the publisher's words; the rest do not yet.** For these,
+the evidence file holds the sentence or table
 cell under a `supporting` key on that figure's entry: the citizenship applications record high, the
 first-decision queue's 49% and 77%, the main applicants' fall of 33%, the work visa and settlement
 comparisons, the top six nationalities and the two that rose, the detected-arrivals total in prose,
