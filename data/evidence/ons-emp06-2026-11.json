@@ -1,0 +1,37 @@
+{
+  "figures": [
+    {
+      "ref": "fiscal/employment-rate-uk-born-population",
+      "previous_value": 74.6,
+      "value": 75.0,
+      "fetched_at": "2026-12-02",
+      "derivation": "ONS publishes 75.03827915221302 and this record holds it rounded to one decimal place, 75.0. The rounding is the whole of the derivation: no figure is combined with any other, and any further component below is context the notes state rather than an input. It is calculated rather than official because a record holds a value and not a precision, so the published number and the recorded one are not the same string, and check-evidence refuses a quote that does not contain the value it evidences. The record's notes also state the Total non-EU rate for this quarter, 75.5505488213813, as a comparison, and it is quoted as a component so that a figure this site states is checkable rather than asserted.",
+      "components": [
+        {
+          "value": 75.03827915221302,
+          "source_url": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/datasets/employmentbycountryofbirthandnationalityemp06/current/emp06nov2026.xls",
+          "quote": "Table EMP06: Employment rates by country of birth: People aged 16 to 64 (not seasonally adjusted). United Kingdom (%) not seasonally adjusted. Column \"UK\" (dataset identifier code LFM6), row \"Jul-Sep 2026\": 75.03827915221302."
+        },
+        {
+          "value": 75.5505488213813,
+          "source_url": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/datasets/employmentbycountryofbirthandnationalityemp06/current/emp06nov2026.xls",
+          "quote": "Table EMP06: Employment rates by country of birth: People aged 16 to 64 (not seasonally adjusted). United Kingdom (%) not seasonally adjusted. Column \"Total non-EU\" (dataset identifier code EQ52), row \"Jul-Sep 2026\": 75.5505488213813."
+        }
+      ]
+    },
+    {
+      "ref": "fiscal/employment-rate-eu-born-residents",
+      "previous_value": 80.9,
+      "value": 81.0,
+      "fetched_at": "2026-12-02",
+      "derivation": "ONS publishes 81.01965193797929 and this record holds it rounded to one decimal place, 81.0. The rounding is the whole of the derivation: no figure is combined with any other, and any further component below is context the notes state rather than an input. It is calculated rather than official because a record holds a value and not a precision, so the published number and the recorded one are not the same string, and check-evidence refuses a quote that does not contain the value it evidences.",
+      "components": [
+        {
+          "value": 81.01965193797929,
+          "source_url": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/datasets/employmentbycountryofbirthandnationalityemp06/current/emp06nov2026.xls",
+          "quote": "Table EMP06: Employment rates by country of birth: People aged 16 to 64 (not seasonally adjusted). United Kingdom (%) not seasonally adjusted. Column \"Total EU (EU27)2\" (dataset identifier code EQ4Y), row \"Jul-Sep 2026\": 81.01965193797929. The sheet prints this column 2 times, under different groupings and the one dataset identifier code, each carrying the same value."
+        }
+      ]
+    }
+  ]
+}

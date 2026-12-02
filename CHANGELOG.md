@@ -9,6 +9,53 @@ underlying statistics. Each figure carries its own `published_date` and `retriev
 
 ## Unreleased
 
+### Both EMP06 employment rates move to the November 2026 edition, 2 December 2026
+
+**75.0% for Jul-Sep 2026**, replacing 74.6% for Apr-Jun 2026, for the UK-born employment rate
+aged 16 to 64. And **81.0% for Jul-Sep 2026**, replacing 80.9% for Apr-Jun 2026, for the
+EU-born rate on the same base. Both moved because ONS published a new edition of EMP06 on 17
+November 2026, and both records were read against it on 2 December 2026. Both stay
+`calculated`, because each is the published figure rounded to one decimal place.
+
+Source: ONS, EMP06: Employment by country of birth and nationality, November 2026 edition,
+taken from the dataset page's Current edition link, sheet "Country of birth rates", read by row
+and column label with xlrd. Evidence in `data/evidence/ons-emp06-2026-11.json`, generated from
+the workbook by script rather than typed.
+
+- **The UK-born rate.** Quoted: "Table EMP06: Employment rates by country of birth: People aged
+  16 to 64 (not seasonally adjusted). United Kingdom (%) not seasonally adjusted. Column "UK"
+  (dataset identifier code LFM6), row "Jul-Sep 2026": 75.03827915221302."
+- **The EU-born rate.** Quoted: "Table EMP06: Employment rates by country of birth: People aged
+  16 to 64 (not seasonally adjusted). United Kingdom (%) not seasonally adjusted. Column "Total
+  EU (EU27)2" (dataset identifier code EQ4Y), row "Jul-Sep 2026": 81.01965193797929. The sheet
+  prints this column 2 times, under different groupings and the one dataset identifier code,
+  each carrying the same value."
+- **The non-EU rate the UK-born note states as a comparison**, not an input to the rounding.
+  Quoted: "Table EMP06: Employment rates by country of birth: People aged 16 to 64 (not
+  seasonally adjusted). United Kingdom (%) not seasonally adjusted. Column "Total non-EU"
+  (dataset identifier code EQ52), row "Jul-Sep 2026": 75.5505488213813."
+
+**The definitions did not change.** The text of the November workbook's Note sheet,
+Introduction sheet and every label and footnote on the rates sheet was diffed against the
+August edition, and the only difference is the publication dates. The Apr-Jun 2026 values the
+records previously held are printed unrevised in the new edition.
+
+**The record notes were re-read and five claims moved with the edition.** The quoted values and
+quarter; the edition named as stating "These are official statistics"; the UK-born note's comparison with the non-EU rate, which still sits above the UK-born
+rate; the EU-born note's count of quarters, now 119, with the EU-born rate above both others in
+every quarter from Jan-Mar 2006, recomputed over the new sheet; and the list of edition files
+that answer at their /current/ address, now November, August, May and February 2026, each
+probed with a 200, against a month with no edition that returns 404.
+
+**One catalogue line was stale and is corrected.** The EMP06 entry in `data/sources.json` still
+said "official statistics in development" after the August update had found the workbook
+stating "These are official statistics". It now reads "Quarterly (latest: July to September
+2026; official statistics)", in the form the other quarterly entries use. It renders in the
+Sources table on `/sources-and-method/`, so that page's text changes.
+
+**Nothing else a reader sees changed.** Neither record reaches a page, so no page prose, footer
+or card moved. `fiscal.json`'s `lastUpdated` moves to 2 December 2026.
+
 ### ONS long-term international migration moved to the November 2026 edition, 2 December 2026
 
 **A new edition, read six days after it was published.** ONS, Long-term international migration,
