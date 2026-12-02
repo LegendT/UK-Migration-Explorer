@@ -1,0 +1,309 @@
+{
+  "figures": [
+    {
+      "ref": "migration/net-migration",
+      "previous_value": 171000,
+      "value": 167000,
+      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Table 1",
+      "quote": "Table 1: Long-term international migration into and out of the United Kingdom by nationality. Net migration, YE Dec 25 P R: All Nationalities 167,000; British -136,000; EU+ -38,000; Non-EU+ 341,000",
+      "supporting_quotes": [
+        {
+          "claim": "The revision the record notes state: the first estimate for the year ending December 2025, published in May 2026, the revised one published in November 2026, and the difference.",
+          "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+          "fetched_at": "2026-12-02",
+          "table_reference": "Table 5",
+          "quote": "Table 5: Revisions to official long-term international immigration, emigration and net migration estimates for YE March 2025 to YE December 2025. YE Dec 25, May 26, Initial estimate (no travel data): Immigration: All 813,000; Immigration: British 110,000; Immigration: EU+ 76,000; Immigration: Non-EU+ 627,000; Emigration: All 642,000; Emigration: British 246,000; Emigration: EU+ 118,000; Emigration: Non-EU+ 278,000; Net migration: All 171,000; Net migration: British -136,000; Net migration: EU+ -42,000; Net migration: Non-EU+ 350,000 | YE Dec 25, Nov 26, Revised provisional estimate (6 months travel data): Immigration: All 839,000; Immigration: British 110,000; Immigration: EU+ 92,000; Immigration: Non-EU+ 636,000; Emigration: All 672,000; Emigration: British 246,000; Emigration: EU+ 130,000; Emigration: Non-EU+ 295,000; Net migration: All 167,000; Net migration: British -136,000; Net migration: EU+ -38,000; Net migration: Non-EU+ 341,000 | YE Dec 25, Nov 26, Revision for 6 months travel data: Immigration: All 26,000; Immigration: British 0; Immigration: EU+ 16,000; Immigration: Non-EU+ 9,000; Emigration: All 30,000; Emigration: British 0; Emigration: EU+ 12,000; Emigration: Non-EU+ 17,000; Net migration: All -4,000; Net migration: British 0; Net migration: EU+ 4,000; Net migration: Non-EU+ -9,000"
+        },
+        {
+          "claim": "Lowest estimate in Table 1 since the year ending March 2021, counting the periods up to the year ending December 2025, and both later periods are lower. Every period from the year ending March 2021 onwards is quoted; the script asserted each one between the two ends is above 167,000.",
+          "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+          "fetched_at": "2026-12-02",
+          "table_reference": "Table 1",
+          "quote": "Table 1: Long-term international migration into and out of the United Kingdom by nationality. Net migration, All Nationalities: YE Mar 21 132,000; YE Jun 21 251,000; YE Sep 21 384,000; YE Dec 21 467,000; YE Mar 22 575,000; YE Jun 22 681,000; YE Sep 22 822,000; YE Dec 22 891,000; YE Mar 23 944,000; YE Jun 23 924,000; YE Sep 23 891,000; YE Dec 23 848,000; YE Mar 24 734,000; YE Jun 24 649,000; YE Sep 24 497,000; YE Dec 24 331,000; YE Mar 25 P R 247,000; YE Jun 25 P R 204,000; YE Sep 25 P R 204,000; YE Dec 25 P R 167,000; YE Mar 26 P 112,000; YE Jun 26 P 77,000"
+        }
+      ]
+    },
+    {
+      "ref": "migration/net-migration-2",
+      "previous_value": 331000,
+      "value": 331000,
+      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Table 1",
+      "quote": "Table 1: Long-term international migration into and out of the United Kingdom by nationality. Net migration, YE Dec 24: All Nationalities 331,000; British -117,000; EU+ -63,000; Non-EU+ 511,000"
+    },
+    {
+      "ref": "migration/net-migration-2023",
+      "previous_value": 848000,
+      "value": 848000,
+      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Table 1",
+      "quote": "Table 1: Long-term international migration into and out of the United Kingdom by nationality. Net migration, YE Dec 23: All Nationalities 848,000; British -104,000; EU+ -53,000; Non-EU+ 1,005,000"
+    },
+    {
+      "ref": "migration/net-migration-peak",
+      "previous_value": 944000,
+      "value": 944000,
+      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Table 1",
+      "quote": "Table 1: Long-term international migration into and out of the United Kingdom by nationality. Net migration, YE Mar 23: All Nationalities 944,000; British -83,000; EU+ -21,000; Non-EU+ 1,047,000",
+      "supporting_quotes": [
+        {
+          "claim": "The bulletin for this edition calls it a peak in its own words.",
+          "source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingjune2026",
+          "fetched_at": "2026-12-02",
+          "quote": "The line chart in Figure 2 shows that net migration has fallen since its peak of 944,000 in year ending (YE) March 2023."
+        }
+      ]
+    },
+    {
+      "ref": "migration/total-long-term-immigration",
+      "previous_value": 813000,
+      "value": 839000,
+      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Table 1",
+      "quote": "Table 1: Long-term international migration into and out of the United Kingdom by nationality. Immigration, YE Dec 25 P R: All Nationalities 839,000; British 110,000; EU+ 92,000; Non-EU+ 636,000",
+      "supporting_quotes": [
+        {
+          "claim": "The revision the record notes state: the first estimate for the year ending December 2025, published in May 2026, the revised one published in November 2026, and the difference.",
+          "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+          "fetched_at": "2026-12-02",
+          "table_reference": "Table 5",
+          "quote": "Table 5: Revisions to official long-term international immigration, emigration and net migration estimates for YE March 2025 to YE December 2025. YE Dec 25, May 26, Initial estimate (no travel data): Immigration: All 813,000; Immigration: British 110,000; Immigration: EU+ 76,000; Immigration: Non-EU+ 627,000; Emigration: All 642,000; Emigration: British 246,000; Emigration: EU+ 118,000; Emigration: Non-EU+ 278,000; Net migration: All 171,000; Net migration: British -136,000; Net migration: EU+ -42,000; Net migration: Non-EU+ 350,000 | YE Dec 25, Nov 26, Revised provisional estimate (6 months travel data): Immigration: All 839,000; Immigration: British 110,000; Immigration: EU+ 92,000; Immigration: Non-EU+ 636,000; Emigration: All 672,000; Emigration: British 246,000; Emigration: EU+ 130,000; Emigration: Non-EU+ 295,000; Net migration: All 167,000; Net migration: British -136,000; Net migration: EU+ -38,000; Net migration: Non-EU+ 341,000 | YE Dec 25, Nov 26, Revision for 6 months travel data: Immigration: All 26,000; Immigration: British 0; Immigration: EU+ 16,000; Immigration: Non-EU+ 9,000; Emigration: All 30,000; Emigration: British 0; Emigration: EU+ 12,000; Emigration: Non-EU+ 17,000; Net migration: All -4,000; Net migration: British 0; Net migration: EU+ 4,000; Net migration: Non-EU+ -9,000"
+        }
+      ]
+    },
+    {
+      "ref": "migration/total-long-term-immigration-2023",
+      "previous_value": 1441000,
+      "value": 1441000,
+      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Table 1",
+      "quote": "Table 1: Long-term international migration into and out of the United Kingdom by nationality. Immigration, YE Dec 23: All Nationalities 1,441,000; British 150,000; EU+ 103,000; Non-EU+ 1,188,000"
+    },
+    {
+      "ref": "migration/total-long-term-immigration-2024",
+      "previous_value": 1012000,
+      "value": 1012000,
+      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Table 1",
+      "quote": "Table 1: Long-term international migration into and out of the United Kingdom by nationality. Immigration, YE Dec 24: All Nationalities 1,012,000; British 140,000; EU+ 91,000; Non-EU+ 780,000"
+    },
+    {
+      "ref": "migration/total-long-term-immigration-peak",
+      "previous_value": 1469000,
+      "value": 1469000,
+      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Table 1",
+      "quote": "Table 1: Long-term international migration into and out of the United Kingdom by nationality. Immigration, YE Mar 23: All Nationalities 1,469,000; British 166,000; EU+ 133,000; Non-EU+ 1,170,000",
+      "supporting_quotes": [
+        {
+          "claim": "The bulletin for this edition calls it a peak in its own words.",
+          "source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingjune2026",
+          "fetched_at": "2026-12-02",
+          "quote": "This figure is down from 893,000 in YE June 2025, continuing a downward trend from the recent peak of 1,469,000 in YE March 2023."
+        },
+        {
+          "claim": "Emigration peaks elsewhere, in the year ending March 2025: the largest All Nationalities emigration estimate of the 57 periods in Table 1, and the only one at that value, asserted by the script that lifted this row.",
+          "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+          "fetched_at": "2026-12-02",
+          "table_reference": "Table 1",
+          "quote": "Table 1: Long-term international migration into and out of the United Kingdom by nationality. Emigration, YE Mar 25 P R: All Nationalities 691,000; British 257,000; EU+ 154,000; Non-EU+ 280,000"
+        }
+      ]
+    },
+    {
+      "ref": "migration/non-eu-plus-long-term-immigration",
+      "previous_value": 627000,
+      "value": 636000,
+      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Table 1",
+      "quote": "Table 1: Long-term international migration into and out of the United Kingdom by nationality. Immigration, YE Dec 25 P R: All Nationalities 839,000; British 110,000; EU+ 92,000; Non-EU+ 636,000",
+      "supporting_quotes": [
+        {
+          "claim": "The revision the record notes state: the first estimate for the year ending December 2025, published in May 2026, the revised one published in November 2026, and the difference.",
+          "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+          "fetched_at": "2026-12-02",
+          "table_reference": "Table 5",
+          "quote": "Table 5: Revisions to official long-term international immigration, emigration and net migration estimates for YE March 2025 to YE December 2025. YE Dec 25, May 26, Initial estimate (no travel data): Immigration: All 813,000; Immigration: British 110,000; Immigration: EU+ 76,000; Immigration: Non-EU+ 627,000; Emigration: All 642,000; Emigration: British 246,000; Emigration: EU+ 118,000; Emigration: Non-EU+ 278,000; Net migration: All 171,000; Net migration: British -136,000; Net migration: EU+ -42,000; Net migration: Non-EU+ 350,000 | YE Dec 25, Nov 26, Revised provisional estimate (6 months travel data): Immigration: All 839,000; Immigration: British 110,000; Immigration: EU+ 92,000; Immigration: Non-EU+ 636,000; Emigration: All 672,000; Emigration: British 246,000; Emigration: EU+ 130,000; Emigration: Non-EU+ 295,000; Net migration: All 167,000; Net migration: British -136,000; Net migration: EU+ -38,000; Net migration: Non-EU+ 341,000 | YE Dec 25, Nov 26, Revision for 6 months travel data: Immigration: All 26,000; Immigration: British 0; Immigration: EU+ 16,000; Immigration: Non-EU+ 9,000; Emigration: All 30,000; Emigration: British 0; Emigration: EU+ 12,000; Emigration: Non-EU+ 17,000; Net migration: All -4,000; Net migration: British 0; Net migration: EU+ 4,000; Net migration: Non-EU+ -9,000"
+        }
+      ]
+    },
+    {
+      "ref": "migration/total-long-term-emigration",
+      "previous_value": 642000,
+      "value": 672000,
+      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Table 1",
+      "quote": "Table 1: Long-term international migration into and out of the United Kingdom by nationality. Emigration, YE Dec 25 P R: All Nationalities 672,000; British 246,000; EU+ 130,000; Non-EU+ 295,000",
+      "supporting_quotes": [
+        {
+          "claim": "The revision the record notes state: the first estimate for the year ending December 2025, published in May 2026, the revised one published in November 2026, and the difference.",
+          "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+          "fetched_at": "2026-12-02",
+          "table_reference": "Table 5",
+          "quote": "Table 5: Revisions to official long-term international immigration, emigration and net migration estimates for YE March 2025 to YE December 2025. YE Dec 25, May 26, Initial estimate (no travel data): Immigration: All 813,000; Immigration: British 110,000; Immigration: EU+ 76,000; Immigration: Non-EU+ 627,000; Emigration: All 642,000; Emigration: British 246,000; Emigration: EU+ 118,000; Emigration: Non-EU+ 278,000; Net migration: All 171,000; Net migration: British -136,000; Net migration: EU+ -42,000; Net migration: Non-EU+ 350,000 | YE Dec 25, Nov 26, Revised provisional estimate (6 months travel data): Immigration: All 839,000; Immigration: British 110,000; Immigration: EU+ 92,000; Immigration: Non-EU+ 636,000; Emigration: All 672,000; Emigration: British 246,000; Emigration: EU+ 130,000; Emigration: Non-EU+ 295,000; Net migration: All 167,000; Net migration: British -136,000; Net migration: EU+ -38,000; Net migration: Non-EU+ 341,000 | YE Dec 25, Nov 26, Revision for 6 months travel data: Immigration: All 26,000; Immigration: British 0; Immigration: EU+ 16,000; Immigration: Non-EU+ 9,000; Emigration: All 30,000; Emigration: British 0; Emigration: EU+ 12,000; Emigration: Non-EU+ 17,000; Net migration: All -4,000; Net migration: British 0; Net migration: EU+ 4,000; Net migration: Non-EU+ -9,000"
+        }
+      ]
+    },
+    {
+      "ref": "migration/total-long-term-emigration-2023",
+      "previous_value": 593000,
+      "value": 593000,
+      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Table 1",
+      "quote": "Table 1: Long-term international migration into and out of the United Kingdom by nationality. Emigration, YE Dec 23: All Nationalities 593,000; British 255,000; EU+ 156,000; Non-EU+ 182,000"
+    },
+    {
+      "ref": "migration/total-long-term-emigration-2024",
+      "previous_value": 680000,
+      "value": 680000,
+      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Table 1",
+      "quote": "Table 1: Long-term international migration into and out of the United Kingdom by nationality. Emigration, YE Dec 24: All Nationalities 680,000; British 257,000; EU+ 155,000; Non-EU+ 269,000"
+    },
+    {
+      "ref": "migration/study-related-immigration",
+      "previous_value": 294000,
+      "value": 299000,
+      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Table 4b",
+      "quote": "Table 4b: Long-term international immigration, emigration and net migration of non-EU+ nationals by reason. Immigration, YE Dec 25 P R: All reasons 636,000; All Study Related 299,000; Study: Main applicant 281,000; Study: Dependant 18,000"
+    },
+    {
+      "ref": "migration/study-related-immigration-main-applicants",
+      "previous_value": 277000,
+      "value": 281000,
+      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Table 4b",
+      "quote": "Table 4b: Long-term international immigration, emigration and net migration of non-EU+ nationals by reason. Immigration, YE Dec 25 P R: All Study Related 299,000; Study: Main applicant 281,000; Study: Dependant 18,000"
+    },
+    {
+      "ref": "migration/study-related-immigration-dependants",
+      "previous_value": 17000,
+      "value": 18000,
+      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Table 4b",
+      "quote": "Table 4b: Long-term international immigration, emigration and net migration of non-EU+ nationals by reason. Immigration, YE Dec 25 P R: All Study Related 299,000; Study: Main applicant 281,000; Study: Dependant 18,000"
+    },
+    {
+      "ref": "migration/work-related-immigration",
+      "previous_value": 146000,
+      "value": 159000,
+      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Table 4b",
+      "quote": "Table 4b: Long-term international immigration, emigration and net migration of non-EU+ nationals by reason. Immigration, YE Dec 25 P R: All reasons 636,000; All Work Related 159,000; Work: Main applicant 72,000; Work: Dependant 87,000",
+      "supporting_quotes": [
+        {
+          "claim": "ONS called the fall in work-related arrivals the main reason for the continued fall in net migration in its May 2026 bulletin, on the estimates of that edition. The November 2026 bulletin does not repeat it for this pair of years.",
+          "source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingdecember2025",
+          "fetched_at": "2026-12-02",
+          "quote": "The number of non-EU+ nationals arriving for work-related reasons fell by 47% in 2025, which was the main reason for the continued fall in net migration; in the same period, overall emigration fell slightly."
+        }
+      ]
+    },
+    {
+      "ref": "migration/work-related-immigration-main-applicants",
+      "previous_value": 71000,
+      "value": 72000,
+      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Table 4b",
+      "quote": "Table 4b: Long-term international immigration, emigration and net migration of non-EU+ nationals by reason. Immigration, YE Dec 25 P R: All Work Related 159,000; Work: Main applicant 72,000; Work: Dependant 87,000"
+    },
+    {
+      "ref": "migration/work-related-immigration-dependants",
+      "previous_value": 74000,
+      "value": 87000,
+      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Table 4b",
+      "quote": "Table 4b: Long-term international immigration, emigration and net migration of non-EU+ nationals by reason. Immigration, YE Dec 25 P R: All Work Related 159,000; Work: Main applicant 72,000; Work: Dependant 87,000"
+    },
+    {
+      "ref": "migration/work-related-immigration-previous-year",
+      "previous_value": 272000,
+      "value": 272000,
+      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Table 4b",
+      "quote": "Table 4b: Long-term international immigration, emigration and net migration of non-EU+ nationals by reason. Immigration, YE Dec 24: All reasons 780,000; All Work Related 272,000; Work: Main applicant 115,000; Work: Dependant 157,000"
+    },
+    {
+      "ref": "migration/asylum-related-immigration",
+      "previous_value": 88000,
+      "value": 88000,
+      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "fetched_at": "2026-12-02",
+      "table_reference": "Table 4b",
+      "quote": "Table 4b: Long-term international immigration, emigration and net migration of non-EU+ nationals by reason. Immigration, YE Dec 25 P R: All reasons 636,000; Family 47,000; All Humanitarian 33,000; Asylum 88,000"
+    },
+    {
+      "ref": "migration/asylum-related-share-of-all-immigration",
+      "previous_value": 10.8,
+      "value": 10.5,
+      "fetched_at": "2026-12-02",
+      "derivation": "88,000 asylum-related long-term immigration, Table 4b, divided by 839,000 total long-term immigration, Table 1, both year ending December 2025 and both marked P R, is 10.49%, shown as 10.5%. ONS publishes the reason breakdown against non-EU+ arrivals only and states no share of all immigration. Both inputs are rounded to the nearest thousand and across the whole rounding interval the share runs from 10.42% to 10.55%. The numerator is unchanged from the May 2026 edition; the denominator was 813,000 there, which gave 10.8%. Both quotes were lifted from the workbook by script, asserting the column label and the value against the record before writing.",
+      "components": [
+        {
+          "value": 88000,
+          "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+          "quote": "Table 4b: Long-term international immigration, emigration and net migration of non-EU+ nationals by reason. Immigration, YE Dec 25 P R: All reasons 636,000; All Work Related 159,000; Work: Main applicant 72,000; Work: Dependant 87,000; All Study Related 299,000; Study: Main applicant 281,000; Study: Dependant 18,000; Family 47,000; All Humanitarian 33,000; Humanitarian: BNO 12,000; Humanitarian: Resettlement 6,000; Humanitarian: Ukraine 15,000; Asylum 88,000; Other 10,000"
+        },
+        {
+          "value": 839000,
+          "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+          "quote": "Table 1: Long-term international migration into and out of the United Kingdom by nationality. Immigration, YE Dec 25 P R: All Nationalities 839,000; British 110,000; EU+ 92,000; Non-EU+ 636,000"
+        }
+      ]
+    }
+  ],
+  "series": [
+    {
+      "file": "netMigrationTimeseries.json",
+      "block": "primary",
+      "previous_vintage": "2026-05-21",
+      "vintage": "2026-11-26",
+      "points": 14,
+      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "fetched_at": "2026-12-02",
+      "quote": "Table 1: Long-term international migration into and out of the United Kingdom by nationality. Net migration, All Nationalities: YE Dec 12 195,000 ... YE Dec 25 P R 167,000 (14 year-ending-December periods read from this column by script, each written to the array from its own cell)"
+    },
+    {
+      "file": "migrationFlowsTimeseries.json",
+      "block": "primary",
+      "previous_vintage": "2026-05-21",
+      "vintage": "2026-11-26",
+      "points": 14,
+      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "fetched_at": "2026-12-02",
+      "quote": "Table 1: Long-term international migration into and out of the United Kingdom by nationality. Immigration, All Nationalities: YE Dec 12 643,000 ... YE Dec 25 P R 839,000 (14 year-ending-December periods read from this column by script, each written to the array from its own cell)"
+    },
+    {
+      "file": "migrationFlowsTimeseries.json",
+      "block": "emigration",
+      "previous_vintage": "2026-05-21",
+      "vintage": "2026-11-26",
+      "points": 14,
+      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "fetched_at": "2026-12-02",
+      "quote": "Table 1: Long-term international migration into and out of the United Kingdom by nationality. Emigration, All Nationalities: YE Dec 12 448,000 ... YE Dec 25 P R 672,000 (14 year-ending-December periods read from this column by script, each written to the array from its own cell)"
+    }
+  ]
+}

@@ -9,6 +9,118 @@ underlying statistics. Each figure carries its own `published_date` and `retriev
 
 ## Unreleased
 
+### ONS long-term international migration moved to the November 2026 edition, 2 December 2026
+
+**A new edition, read six days after it was published.** ONS, Long-term international migration,
+provisional: year ending June 2026, published 26 November 2026. Every value was read from the
+publication spreadsheet that accompanies it, Tables 1 and 4b, by a script that asserts the row
+and column label of each cell it reads, and each is quoted in
+`data/evidence/ons-ltim-year-ending-june-2026.json`.
+
+**The periods did not move.** The edition leads with the year ending June 2026. The two ONS series
+this site charts are calendar-year, and nine records are tied to points on them, so every ONS flow
+record stays on the year ending December it already covered and takes this edition's estimate for
+that period. The year ending June 2026 estimates are not held here.
+
+**ONS revised the year ending December 2025, and eleven records moved with it.** Table 5 of the
+spreadsheet states the revision: the first estimates, published in May 2026 with no travel data,
+were replaced by estimates using six months of it. ONS marks the period provisional and revised.
+
+| Figure, year ending December 2025 | Was, May 2026 edition | Now, November 2026 edition |
+| --- | --- | --- |
+| Net migration, Table 1 | 171,000 | 167,000 |
+| Total long-term immigration, Table 1 | 813,000 | 839,000 |
+| Total long-term emigration, Table 1 | 642,000 | 672,000 |
+| Non-EU+ long-term immigration, Table 1 | 627,000 | 636,000 |
+| Study-related immigration, Table 4b | 294,000 | 299,000 |
+| Study-related, main applicants, Table 4b | 277,000 | 281,000 |
+| Study-related, dependants, Table 4b | 17,000 | 18,000 |
+| Work-related immigration, Table 4b | 146,000 | 159,000 |
+| Work-related, main applicants, Table 4b | 71,000 | 72,000 |
+| Work-related, dependants, Table 4b | 74,000 | 87,000 |
+| Asylum applicants as a share of all long-term immigration, calculated | 10.8% | 10.5% |
+
+The share is this site's own division, 88,000 over 839,000, which is 10.49%. Its numerator did not
+move; the fall is the revision to total immigration. Across the rounding of both inputs it runs
+from 10.42% to 10.55%, so the last digit is less secure than it was.
+
+**Ten records were re-read against the new edition and held their values.** Net migration,
+immigration and emigration for the years ending December 2023 and 2024; the two highest
+twelve-month estimates, both in the year ending March 2023; work-related immigration for the year
+ending December 2024; and asylum-related immigration for the year ending December 2025, at 88,000.
+Each now cites the new edition and has an evidence entry quoting its cell. The two maxima were
+re-derived rather than carried forward: each is the largest of the 57 year-ending periods in
+Table 1 and no other period equals it.
+
+**Both series were replaced whole, not appended to.** Net migration, immigration and emigration,
+fourteen year-ending-December points each, every point read from this edition. Only the 2025 point
+of each differs from the May 2026 edition. The 2024 points no longer carry ONS's revised marker.
+The 2025 points are marked both provisional and revised by ONS and are recorded here as
+provisional, because the field that holds the marker takes one value. The discontinued series
+frozen at its 2020 vintage was not touched.
+
+**Records that cited the bulletin now cite the spreadsheet.** The bulletin for this edition prints
+no year-ending-December estimate, so a record pointing at it would cite a page that does not
+contain its figure. The two maxima cite the spreadsheet too, as the other nineteen records do, and
+the bulletin sentence that calls each one a peak is quoted beside its cell in the evidence file.
+
+**What the notes assert beyond a record's own value is quoted as well**, under
+`supporting_quotes` in the same file: the Table 5 rows giving the May 2026 estimate, the November
+2026 estimate and the revision; every net migration estimate in Table 1 from the year ending
+March 2021 onwards, which is what "lowest since" rests on; and the emigration maximum, 691,000 in
+the year ending March 2025. No check reads those quotes. They were lifted by the same script, with
+the comparisons asserted.
+
+**`data/sources.json` was opened and held.** Its entry for this publisher names no edition, so
+nothing in it moved.
+
+**Record notes were re-read against the release, and these stopped being true.** Total immigration
+is down 17% on the year before, not 20%, and non-EU+ nationals are about 76% of it, not 77%.
+Work-related immigration is 25% of non-EU+ immigration, not 23%, and humanitarian routes about 5%,
+not 6%. The three nationality groups no longer sum exactly to the immigration total: they come to
+838,000 against a published 839,000, which is rounding. The work main applicant and dependant
+figures now do sum exactly to their total, where they fell one thousand short before. Notes that
+said a year ending December 2024 figure was revised "in this release" now say which release.
+
+**The fall in work-related immigration is no longer a figure ONS states.** The May 2026 bulletin
+gave it as 47%, computed on unrounded figures. The later end has since been revised from 146,000
+to 159,000, and the bulletin for this edition compares years ending June. On the two rounded
+records, 159,000 against 272,000, the fall is 41.5%. `/migration/` and the home page card now say
+about two-fifths, and `/migration/` says it is this site's arithmetic from the two rounded figures.
+The May 2026 bulletin also called that fall "the main reason for the continued fall in net
+migration". `/migration/` used to attribute that view to ONS in the present tense, as the largest
+single contributor; it now dates the sentence to the May 2026 bulletin and uses ONS's words.
+
+**Page prose was edited in this update, which the procedure does not normally allow.** The
+owner's brief for this update overrode step 6 of `docs/UPDATING-DATA.md`, which leaves every page
+alone, for sentences where a number or an edition name had become wrong. On `/migration/`, the
+source lines of all three charts, the humanitarian share and the fall in work-related immigration.
+On the claim that most immigration is asylum seekers, the non-EU+ share, the work share and the
+humanitarian share. The source notes of three claim pages, and the source line of the reasons
+chart, now say the figures come from the year ending June 2026 edition and are its estimates for
+the year ending December 2025. The period table on `/sources-and-method/` was read and not
+changed, because the period it gives for these measures is still the one the site holds.
+
+**The home page card changed in three places.** It says work-related immigration fell by about
+two-fifths, where it said nearly half. It no longer says "ONS says this level was last seen when
+the new immigration system was introduced in early 2021", which was the May 2026 bulletin speaking
+of 171,000; it says the estimate is the lowest in Table 1 since the year ending March 2021,
+counting the periods up to December 2025. And it no longer calls the year ending December 2024
+figure revised, because this edition does not mark that period as revised. The record's period
+label lost "(updated estimate)" for the same reason.
+
+**The calculated share stays at one decimal place**, on the owner's decision. Its note records
+that the last digit is not secure and that the displayed precision is his to revisit.
+
+**Three foreign-born population records were not updated.** The spreadsheet for this edition has
+no Table 9, the table their figures were read from, and its bulletin does not give them. They
+still cite the May 2026 edition, and the release check will go on reporting them as behind.
+
+**Not established**: the points between the two ends of each series, which no check reads, though
+the script wrote each from its own cell; that the provisional estimates will stand; and that the
+sentences around these figures are still true where they state a cause or attribute a view to
+ONS, which is the limit this site publishes.
+
 ### Asylum appeals moved to April to June 2026, 3 November 2026
 
 **A new edition, read 54 days after it was published and 24 days after this site's own one-month

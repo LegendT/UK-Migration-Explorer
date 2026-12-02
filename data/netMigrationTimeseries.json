@@ -4,9 +4,9 @@
   "unit": "people",
   "geography": "United Kingdom",
   "statistical_status": "Official statistics in development",
-  "lastUpdated": "2026-08-11",
-  "vintage": "21 May 2026 release. Single vintage throughout.",
-  "note": "USE THIS SERIES, NOT THE HISTORICAL ONE BELOW. Every point comes from one ONS release (21 May 2026), because ONS states that the full time series associated with a release must be used and that you cannot add the most recent estimates to a time series from previous releases. Refresh the whole array each release; never append. COMPARABILITY BREAK AT JUNE 2021: ONS states that comparisons between estimates before and after June 2021 should be treated with caution because of changes in methodology, and that pre-Census 2021 estimates should not be compared with post-Census 2021 estimates. Mark this break on any chart. The pre-2021 British-national component is Census-adjusted International Passenger Survey data, which is why ONS draws the line where it does. The publisher's per-vintage marker is held per point in ons_marker and is deliberately not restated here; a point carrying none is settled in this release, which is not the same as immutable. The November 2025 method change revised the whole pre-2024 series, and the 2022 estimate is now substantially higher than when it was first published.",
+  "lastUpdated": "2026-12-02",
+  "vintage": "26 November 2026 release. Single vintage throughout.",
+  "note": "USE THIS SERIES, NOT THE HISTORICAL ONE BELOW. Every point comes from one ONS release (26 November 2026), because ONS states that the full time series associated with a release must be used and that you cannot add the most recent estimates to a time series from previous releases. Refresh the whole array each release; never append. COMPARABILITY BREAK AT JUNE 2021: ONS states that comparisons between estimates before and after June 2021 should be treated with caution because of changes in methodology, and that pre-Census 2021 estimates should not be compared with post-Census 2021 estimates. Mark this break on any chart. The pre-2021 British-national component is Census-adjusted International Passenger Survey data, which is why ONS draws the line where it does. The publisher's per-vintage marker is held per point in ons_marker and is deliberately not restated here; a point carrying none is settled in this release, which is not the same as immutable. ONS marks the year ending December 2025 P R in this release, provisional and revised; ons_marker holds one value, so that point carries provisional and the revision is recorded in CHANGELOG.md. This is a calendar-year series, so the year ending June 2026 estimate this release leads with is not in it. The November 2025 method change revised the whole pre-2024 series, and the 2022 estimate is now substantially higher than when it was first published.",
   "attribution": "Source: Office for National Statistics licensed under the Open Government Licence.",
   "data": [
     {
@@ -14,141 +14,140 @@
       "period_label": "year ending December 2012",
       "value": 195000,
       "confidence_level": "provisional",
-      "source_name": "ONS, Long-term international immigration, emigration and net migration flows, provisional (May 2026 publication spreadsheet, Table 1)",
-      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingdecember2025/may2026publicationspreadsheet.xlsx",
-      "published_date": "2026-05-21",
-      "retrieved_date": "2026-08-11"
+      "source_name": "ONS, Long-term international immigration, emigration and net migration flows, provisional (November 2026 publication spreadsheet, Table 1)",
+      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "published_date": "2026-11-26",
+      "retrieved_date": "2026-12-02"
     },
     {
       "date": "2013-12-31",
       "period_label": "year ending December 2013",
       "value": 244000,
       "confidence_level": "provisional",
-      "source_name": "ONS, Long-term international immigration, emigration and net migration flows, provisional (May 2026 publication spreadsheet, Table 1)",
-      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingdecember2025/may2026publicationspreadsheet.xlsx",
-      "published_date": "2026-05-21",
-      "retrieved_date": "2026-08-11"
+      "source_name": "ONS, Long-term international immigration, emigration and net migration flows, provisional (November 2026 publication spreadsheet, Table 1)",
+      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "published_date": "2026-11-26",
+      "retrieved_date": "2026-12-02"
     },
     {
       "date": "2014-12-31",
       "period_label": "year ending December 2014",
       "value": 284000,
       "confidence_level": "provisional",
-      "source_name": "ONS, Long-term international immigration, emigration and net migration flows, provisional (May 2026 publication spreadsheet, Table 1)",
-      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingdecember2025/may2026publicationspreadsheet.xlsx",
-      "published_date": "2026-05-21",
-      "retrieved_date": "2026-08-11"
+      "source_name": "ONS, Long-term international immigration, emigration and net migration flows, provisional (November 2026 publication spreadsheet, Table 1)",
+      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "published_date": "2026-11-26",
+      "retrieved_date": "2026-12-02"
     },
     {
       "date": "2015-12-31",
       "period_label": "year ending December 2015",
       "value": 303000,
       "confidence_level": "provisional",
-      "source_name": "ONS, Long-term international immigration, emigration and net migration flows, provisional (May 2026 publication spreadsheet, Table 1)",
-      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingdecember2025/may2026publicationspreadsheet.xlsx",
-      "published_date": "2026-05-21",
-      "retrieved_date": "2026-08-11"
+      "source_name": "ONS, Long-term international immigration, emigration and net migration flows, provisional (November 2026 publication spreadsheet, Table 1)",
+      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "published_date": "2026-11-26",
+      "retrieved_date": "2026-12-02"
     },
     {
       "date": "2016-12-31",
       "period_label": "year ending December 2016",
       "value": 249000,
       "confidence_level": "provisional",
-      "source_name": "ONS, Long-term international immigration, emigration and net migration flows, provisional (May 2026 publication spreadsheet, Table 1)",
-      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingdecember2025/may2026publicationspreadsheet.xlsx",
-      "published_date": "2026-05-21",
-      "retrieved_date": "2026-08-11"
+      "source_name": "ONS, Long-term international immigration, emigration and net migration flows, provisional (November 2026 publication spreadsheet, Table 1)",
+      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "published_date": "2026-11-26",
+      "retrieved_date": "2026-12-02"
     },
     {
       "date": "2017-12-31",
       "period_label": "year ending December 2017",
       "value": 208000,
       "confidence_level": "provisional",
-      "source_name": "ONS, Long-term international immigration, emigration and net migration flows, provisional (May 2026 publication spreadsheet, Table 1)",
-      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingdecember2025/may2026publicationspreadsheet.xlsx",
-      "published_date": "2026-05-21",
-      "retrieved_date": "2026-08-11"
+      "source_name": "ONS, Long-term international immigration, emigration and net migration flows, provisional (November 2026 publication spreadsheet, Table 1)",
+      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "published_date": "2026-11-26",
+      "retrieved_date": "2026-12-02"
     },
     {
       "date": "2018-12-31",
       "period_label": "year ending December 2018",
       "value": 276000,
       "confidence_level": "provisional",
-      "source_name": "ONS, Long-term international immigration, emigration and net migration flows, provisional (May 2026 publication spreadsheet, Table 1)",
-      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingdecember2025/may2026publicationspreadsheet.xlsx",
-      "published_date": "2026-05-21",
-      "retrieved_date": "2026-08-11"
+      "source_name": "ONS, Long-term international immigration, emigration and net migration flows, provisional (November 2026 publication spreadsheet, Table 1)",
+      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "published_date": "2026-11-26",
+      "retrieved_date": "2026-12-02"
     },
     {
       "date": "2019-12-31",
       "period_label": "year ending December 2019",
       "value": 184000,
       "confidence_level": "provisional",
-      "source_name": "ONS, Long-term international immigration, emigration and net migration flows, provisional (May 2026 publication spreadsheet, Table 1)",
-      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingdecember2025/may2026publicationspreadsheet.xlsx",
-      "published_date": "2026-05-21",
-      "retrieved_date": "2026-08-11"
+      "source_name": "ONS, Long-term international immigration, emigration and net migration flows, provisional (November 2026 publication spreadsheet, Table 1)",
+      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "published_date": "2026-11-26",
+      "retrieved_date": "2026-12-02"
     },
     {
       "date": "2020-12-31",
       "period_label": "year ending December 2020",
       "value": 93000,
       "confidence_level": "provisional",
-      "source_name": "ONS, Long-term international immigration, emigration and net migration flows, provisional (May 2026 publication spreadsheet, Table 1)",
-      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingdecember2025/may2026publicationspreadsheet.xlsx",
-      "published_date": "2026-05-21",
-      "retrieved_date": "2026-08-11"
+      "source_name": "ONS, Long-term international immigration, emigration and net migration flows, provisional (November 2026 publication spreadsheet, Table 1)",
+      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "published_date": "2026-11-26",
+      "retrieved_date": "2026-12-02"
     },
     {
       "date": "2021-12-31",
       "period_label": "year ending December 2021",
       "value": 467000,
       "confidence_level": "provisional",
-      "source_name": "ONS, Long-term international immigration, emigration and net migration flows, provisional (May 2026 publication spreadsheet, Table 1)",
-      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingdecember2025/may2026publicationspreadsheet.xlsx",
-      "published_date": "2026-05-21",
-      "retrieved_date": "2026-08-11"
+      "source_name": "ONS, Long-term international immigration, emigration and net migration flows, provisional (November 2026 publication spreadsheet, Table 1)",
+      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "published_date": "2026-11-26",
+      "retrieved_date": "2026-12-02"
     },
     {
       "date": "2022-12-31",
       "period_label": "year ending December 2022",
       "value": 891000,
       "confidence_level": "provisional",
-      "source_name": "ONS, Long-term international immigration, emigration and net migration flows, provisional (May 2026 publication spreadsheet, Table 1)",
-      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingdecember2025/may2026publicationspreadsheet.xlsx",
-      "published_date": "2026-05-21",
-      "retrieved_date": "2026-08-11"
+      "source_name": "ONS, Long-term international immigration, emigration and net migration flows, provisional (November 2026 publication spreadsheet, Table 1)",
+      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "published_date": "2026-11-26",
+      "retrieved_date": "2026-12-02"
     },
     {
       "date": "2023-12-31",
       "period_label": "year ending December 2023",
       "value": 848000,
       "confidence_level": "provisional",
-      "source_name": "ONS, Long-term international immigration, emigration and net migration flows, provisional (May 2026 publication spreadsheet, Table 1)",
-      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingdecember2025/may2026publicationspreadsheet.xlsx",
-      "published_date": "2026-05-21",
-      "retrieved_date": "2026-08-11"
+      "source_name": "ONS, Long-term international immigration, emigration and net migration flows, provisional (November 2026 publication spreadsheet, Table 1)",
+      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "published_date": "2026-11-26",
+      "retrieved_date": "2026-12-02"
     },
     {
       "date": "2024-12-31",
       "period_label": "year ending December 2024",
       "value": 331000,
       "confidence_level": "provisional",
-      "source_name": "ONS, Long-term international immigration, emigration and net migration flows, provisional (May 2026 publication spreadsheet, Table 1)",
-      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingdecember2025/may2026publicationspreadsheet.xlsx",
-      "published_date": "2026-05-21",
-      "retrieved_date": "2026-08-11",
-      "ons_marker": "revised"
+      "source_name": "ONS, Long-term international immigration, emigration and net migration flows, provisional (November 2026 publication spreadsheet, Table 1)",
+      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "published_date": "2026-11-26",
+      "retrieved_date": "2026-12-02"
     },
     {
       "date": "2025-12-31",
       "period_label": "year ending December 2025",
-      "value": 171000,
+      "value": 167000,
       "confidence_level": "provisional",
-      "source_name": "ONS, Long-term international immigration, emigration and net migration flows, provisional (May 2026 publication spreadsheet, Table 1)",
-      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingdecember2025/may2026publicationspreadsheet.xlsx",
-      "published_date": "2026-05-21",
-      "retrieved_date": "2026-08-11",
+      "source_name": "ONS, Long-term international immigration, emigration and net migration flows, provisional (November 2026 publication spreadsheet, Table 1)",
+      "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingjune2026/nov2026publicationspreadsheetfinal.xlsx",
+      "published_date": "2026-11-26",
+      "retrieved_date": "2026-12-02",
       "ons_marker": "provisional"
     }
   ],
