@@ -72,7 +72,8 @@ changed.
 ## Source notes
 
 Office for National Statistics, long-term international migration, provisional, year
-ending December 2025, published 21 May 2026. Official statistics in development;
+ending June 2026 edition, published 26 November 2026. The figures used here are its
+estimates for the year ending December 2025. Official statistics in development;
 estimates are provisional and have been revised substantially in recent releases.
 
 [Long-term migration](/what-the-words-mean/#long-term-migration) counts moves of 12 months or more. It does not count visits, and it

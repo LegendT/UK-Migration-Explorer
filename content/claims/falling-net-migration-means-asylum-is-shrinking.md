@@ -103,7 +103,8 @@ denominator they meant.
 ## Source notes
 
 Net migration: Office for National Statistics, long-term international migration,
-provisional, year ending December 2025, published 21 May 2026. An official statistic in
+provisional, year ending June 2026 edition, published 26 November 2026. The figures used here
+are its estimates for the year ending December 2025. An official statistic in
 development. ONS advises that estimates either side of June 2021 are not directly comparable,
 because the method used to produce them changed.
 

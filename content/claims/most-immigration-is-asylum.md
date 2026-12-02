@@ -29,7 +29,7 @@ source: ONS
 ## What the data says
 
 Total long-term immigration to the UK was {{migration/total-long-term-immigration}} in
-the year ending December 2025. Of that, {{migration/non-eu-plus-long-term-immigration}} people, around 77%, were
+the year ending December 2025. Of that, {{migration/non-eu-plus-long-term-immigration}} people, around 76%, were
 [non-EU+](/what-the-words-mean/#non-eu-plus)
 nationals, and ONS publishes a breakdown by reason for that group:
 
@@ -38,13 +38,13 @@ nationals, and ONS publishes a breakdown by reason for that group:
 | Reason | People | Share of non-EU+ arrivals |
 | --- | --- | --- |
 | Study | {{migration/study-related-immigration}} | 47% |
-| Work | {{migration/work-related-immigration}} | 23% |
+| Work | {{migration/work-related-immigration}} | 25% |
 | Asylum applicants | {{migration/asylum-related-immigration}} | 14% |
 
 Study alone was more than three times the size of the asylum figure.
 
 Those are ONS reason categories, and they are not the whole of the non-EU+ total.
-Humanitarian routes are counted separately, at about 6%, and family at about 7%. The 14%
+Humanitarian routes are counted separately, at about 5%, and family at about 7%. The 14%
 above is asylum applicants only, so treating it as "asylum and humanitarian" would
 understate the combined category while misstating the asylum one.
 
@@ -97,7 +97,8 @@ back further.
 ## Source notes
 
 Office for National Statistics, long-term international migration, provisional, year
-ending December 2025, published 21 May 2026. Home Office, immigration system statistics,
+ending June 2026 edition, published 26 November 2026. The figures used here are its
+estimates for the year ending December 2025. Home Office, immigration system statistics,
 year ending September 2026, published 26 November 2026.
 
 **Important limitation on the reason breakdown.** ONS publishes reason splits for non-EU+
