@@ -192,7 +192,7 @@
       "previous_value": 18.9,
       "value": 18.9,
       "fetched_at": "2026-08-03",
-      "derivation": "13,115,000 non-UK-born at 30 June 2024, Table 9 of the ONS long-term international migration spreadsheet and Table 3 of the bulletin it accompanies, divided by the accredited mid-2024 UK population of 69,281,400 is 18.93%, shown as 18.9%. ONS publishes no such share.",
+      "derivation": "13,115,000 non-UK-born at 30 June 2024, Table 9 of the ONS long-term international migration spreadsheet and Table 3 of the bulletin it accompanies, divided by the accredited mid-2024 UK population of 69,256,300 is 18.94%, shown as 18.9%. ONS publishes no such share. The denominator moved on 22 December 2026 from the first estimate, 69,281,400 (18.93%), to the estimate ONS revised in its mid-2025 release of 1 October 2026; the share did not move.",
       "components": [
         {
           "value": 13115000,
@@ -200,9 +200,9 @@
           "quote": "Table 9: Estimates of the non-UK-born population of the United Kingdom by EU+ born and non-EU+ born Census Days 2021 and 2022 to June 2024. 30 June 2024, UK: EU+ born population 3,871,000; Non-EU+ born population 9,244,000; Total non-UK born population 13,115,000"
         },
         {
-          "value": 69281400,
-          "source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/annualmidyearpopulationestimates/mid2024",
-          "quote": "The population of the UK continued to grow in the year to mid-2024, reaching an estimated 69.3 million people (69,281,400)."
+          "value": 69256300,
+          "source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/annualmidyearpopulationestimates/mid2025",
+          "quote": "For mid-2024, the UK population was revised to 69,256,300, a decrease of 25,200"
         }
       ]
     },

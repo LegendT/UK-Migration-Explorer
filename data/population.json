@@ -1,6 +1,6 @@
 {
   "theme": "Population and integration",
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-22",
   "note": "Foreign-born population figures come in two vintages. The census-based baseline is the 2021/22 Census (Census 2021 for England, Wales and Northern Ireland; Census 2022 for Scotland). In May 2026 ONS published a rolled-forward mid-2024 estimate of the non-UK-born population (13,115,000, about 18.9% of the population), an official statistic in development and provisional; ONS produced no June 2025 estimate because 2025 deaths data are not yet available, and it publishes no percentage. Citizenship and settlement figures come from Home Office Immigration system statistics (year ending September 2026).",
   "metrics": [
     {
@@ -30,9 +30,9 @@
       "source_name": "Migration Observatory (University of Oxford), Migrants in the UK: An Overview",
       "source_id": "migration-observatory",
       "source_url": "https://migrationobservatory.ox.ac.uk/resources/briefings/migrants-in-the-uk-an-overview/",
-      "published_date": "2024-08-09",
-      "retrieved_date": "2026-08-11",
-      "notes": "Roughly one in six residents, of a total population of 66.9 million at the time. Up from about 9% in 2004. NOT AN ACCREDITED FIGURE AND NOT AN OFFICIAL RELEASE, REGRADED 4 August 2026 under R1 call 8. The Migration Observatory builds this share itself, saying it combines 2021 data for England, Wales and Northern Ireland with 2022 data for Scotland, and no census release carries a UK-wide share. Nor is any UK-level figure accredited: ONS grants accreditation to the England and Wales and Northern Ireland statistics in its census-based UK release and states that the Scotland, Great Britain and UK ones have \"just Official Statistics status, without accreditation\". The source was NOT moved onto that ONS release, and the reason is mechanical: its table UK05 prints country-of-birth cells by sex and age and no totals at all, so a numerator and a denominator taken from it are sums of 36 rows rather than published values, and could not be quoted as components. CHECKED AGAINST IT ANYWAY, 4 August 2026: summing UK05 gives 10,724,293 of 66,912,612 usual residents, 16.03%, and a control against UK01 agrees on the population to twenty-five people. So the published 16% is independently corroborated by ONS even though it is read from the briefing. For the later provisional estimate see foreign-born-share-mid-2024.",
+      "published_date": "2026-09-11",
+      "retrieved_date": "2026-12-22",
+      "notes": "Roughly one in six residents. Up from about 9% in 2004. MOVED TO THE EDITION OF 11 SEPTEMBER 2026 on 22 December 2026: that edition leads with 19% for 2024 and no longer prints the sentence the earlier quote came from, with its total population of 66.9 million; it states the 16% as the national average in its London passage and the 10.7 million in its own sentence, and both are quoted. The total population is now read from ONS alone, as the check below records. NOT AN ACCREDITED FIGURE AND NOT AN OFFICIAL RELEASE, REGRADED 4 August 2026 under R1 call 8. The Migration Observatory builds this share itself, saying it combines 2021 data for England, Wales and Northern Ireland with 2022 data for Scotland, and no census release carries a UK-wide share. Nor is any UK-level figure accredited: ONS grants accreditation to the England and Wales and Northern Ireland statistics in its census-based UK release and states that the Scotland, Great Britain and UK ones have \"just Official Statistics status, without accreditation\". The source was NOT moved onto that ONS release, and the reason is mechanical: its table UK05 prints country-of-birth cells by sex and age and no totals at all, so a numerator and a denominator taken from it are sums of 36 rows rather than published values, and could not be quoted as components. CHECKED AGAINST IT ANYWAY, 4 August 2026: summing UK05 gives 10,724,293 of 66,912,612 usual residents, 16.03%, and a control against UK01 agrees on the population to twenty-five people. So the published 16% is independently corroborated by ONS even though it is read from the briefing. For the later provisional estimate see foreign-born-share-mid-2024.",
       "confidence_level": "estimated"
     },
     {
@@ -64,13 +64,13 @@
       "source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingdecember2025",
       "published_date": "2026-05-21",
       "retrieved_date": "2026-08-11",
-      "notes": "Calculated by this project: 13,115,000 non-UK-born (ONS LTIM provisional, mid-2024) divided by the accredited mid-2024 UK population of 69,281,400 (ONS mid-year estimate, published 26 September 2025) is 18.93%, shown here as 18.9%. ONS does not publish this share directly. The numerator is an official statistic in development and provisional, so treat the share as approximate; it is often rounded to about 19%.",
+      "notes": "Calculated by this project: 13,115,000 non-UK-born (ONS LTIM provisional, mid-2024) divided by the accredited mid-2024 UK population of 69,256,300 (ONS mid-year estimate as revised on 1 October 2026, population/total-uk-population-mid-2024) is 18.94%, shown here as 18.9%. It was first calculated on the first estimate, 69,281,400, which gave 18.93%: the revision does not move the share. ONS does not publish this share directly. The numerator is an official statistic in development and provisional, so treat the share as approximate; it is often rounded to about 19%.",
       "confidence_level": "calculated"
     },
     {
       "id": "non-british-share-of-uk-population",
       "metric_name": "Non-British (foreign-citizen) share of UK population",
-      "value": 10,
+      "value": 9.6,
       "unit": "%",
       "date": "2021-03-21",
       "period_label": "2021/22 Census",
@@ -78,25 +78,41 @@
       "source_name": "Migration Observatory (University of Oxford), Migrants in the UK: An Overview",
       "source_id": "migration-observatory",
       "source_url": "https://migrationobservatory.ox.ac.uk/resources/briefings/migrants-in-the-uk-an-overview/",
-      "published_date": "2024-08-09",
-      "retrieved_date": "2026-08-11",
-      "notes": "Foreign-citizen (non-British nationality) share, up from about 5% in 2004. Differs from the foreign-born group: many migrants naturalise, and some UK-born residents are non-citizens.",
+      "published_date": "2026-09-11",
+      "retrieved_date": "2026-12-22",
+      "notes": "Foreign-citizen (non-British nationality) share, up from about 5% in 2004. The edition of 9 August 2024 rounded the same share to 10%; the edition of 11 September 2026 prints 9.6%, and this record moved to it on 22 December 2026. Differs from the foreign-born group: many migrants naturalise, and some UK-born residents are non-citizens.",
       "confidence_level": "estimated"
     },
     {
       "id": "total-uk-population",
       "metric_name": "Total UK population (mid-year estimate)",
-      "value": 69281400,
+      "value": 69483900,
+      "unit": "people",
+      "date": "2025-06-30",
+      "period_label": "mid-2025",
+      "geography": "United Kingdom",
+      "source_name": "ONS, Population estimates for the UK: mid-2025 (released 1 October 2026)",
+      "source_id": "ons-population",
+      "source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/annualmidyearpopulationestimates/mid2025",
+      "published_date": "2026-10-01",
+      "retrieved_date": "2026-12-22",
+      "notes": "Latest official mid-year estimate (69.5 million). Up 227,700 on the revised mid-2024 estimate, with net international migration of 222,900 in the year to mid-2025, down from 651,700 the year before. Accredited official statistics. MOVED FROM MID-2024 on 22 December 2026: this record held the first mid-2024 estimate, 69,281,400; the share calculated for mid-2024 now divides by population/total-uk-population-mid-2024, so the two periods are not mixed.",
+      "confidence_level": "official"
+    },
+    {
+      "id": "total-uk-population-mid-2024",
+      "metric_name": "Total UK population, mid-2024 (revised)",
+      "value": 69256300,
       "unit": "people",
       "date": "2024-06-30",
       "period_label": "mid-2024",
       "geography": "United Kingdom",
-      "source_name": "ONS, Population estimates for the UK: mid-2024 (released 26 September 2025)",
+      "source_name": "ONS, Population estimates for the UK: mid-2025 (released 1 October 2026)",
       "source_id": "ons-population",
-      "source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/annualmidyearpopulationestimates/mid2024",
-      "published_date": "2025-09-26",
-      "retrieved_date": "2026-08-11",
-      "notes": "Latest official mid-year estimate (69.3 million). Up 755,300 (1.1%) on mid-2023, with net international migration of 738,700 the main driver. Accredited official statistics.",
+      "source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/annualmidyearpopulationestimates/mid2025",
+      "published_date": "2026-10-01",
+      "retrieved_date": "2026-12-22",
+      "notes": "ONS revised mid-2024 to 69,256,300 in the mid-2025 release, down 25,200 on the first estimate of 69,281,400 (published 26 September 2025). The denominator for population/foreign-born-share-mid-2024: 13,115,000 divided by 69,256,300 is 18.94%, shown as 18.9%, the same as on the first estimate. Accredited official statistics.",
       "confidence_level": "official"
     },
     {
@@ -110,9 +126,9 @@
       "source_name": "Migration Observatory (University of Oxford), Migrants in the UK: An Overview",
       "source_id": "migration-observatory",
       "source_url": "https://migrationobservatory.ox.ac.uk/resources/briefings/migrants-in-the-uk-an-overview/",
-      "published_date": "2024-08-09",
-      "retrieved_date": "2026-08-11",
-      "notes": "India was the largest single country of birth (9%). The top five, India (9%), Poland (8%), Pakistan (6%), Romania (5%), Ireland (4%), together accounted for 32% of the foreign-born population.",
+      "published_date": "2026-09-11",
+      "retrieved_date": "2026-12-22",
+      "notes": "India was the largest single country of birth (9%). The top five, India (9%), Poland (8%), Pakistan (6%), Romania (5%), Ireland (4%), together accounted for around a third of the foreign-born population. The edition of 9 August 2024 put that at 32%; the edition of 11 September 2026 says around a third.",
       "confidence_level": "estimated"
     },
     {
@@ -279,8 +295,8 @@
       "source_name": "Migration Observatory (University of Oxford), Migrants in the UK: An Overview",
       "source_id": "migration-observatory",
       "source_url": "https://migrationobservatory.ox.ac.uk/resources/briefings/migrants-in-the-uk-an-overview/",
-      "published_date": "2024-08-09",
-      "retrieved_date": "2026-08-11",
+      "published_date": "2026-09-11",
+      "retrieved_date": "2026-12-22",
       "notes": "About 47% of foreign-born residents lived in London and the South East, against 27% of the overall population.",
       "confidence_level": "estimated"
     },
@@ -295,8 +311,8 @@
       "source_name": "Migration Observatory (University of Oxford), Migrants in the UK: An Overview",
       "source_id": "migration-observatory",
       "source_url": "https://migrationobservatory.ox.ac.uk/resources/briefings/migrants-in-the-uk-an-overview/",
-      "published_date": "2024-08-09",
-      "retrieved_date": "2026-08-11",
+      "published_date": "2026-09-11",
+      "retrieved_date": "2026-12-22",
       "notes": "THE SOURCE GIVES A FLOOR AND THIS RECORD HOLDS A POINT: the briefing says 'More than 40% of its residents had been born abroad', so 40 is the least it can be and not an estimate of what it is. Anything written from this record has to say at least, and a sentence reading 40% of Londoners were born abroad is not supported by it. The 2021 Census figure itself is not quoted by the briefing. Highest of any region. National average 16%. Lowest: North East (7%), Wales (7%), Northern Ireland (9%).",
       "confidence_level": "estimated"
     }

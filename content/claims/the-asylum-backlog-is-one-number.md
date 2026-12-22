@@ -23,7 +23,7 @@ layout: claim.njk
 permalink: /common-claims/the-asylum-backlog-is-one-number/
 order: 10
 suppressPageHeader: true
-period: as at 30 September 2026 (first decisions) and 30 June 2026 (appeals)
+period: as at 30 September 2026 (first decisions and appeals)
 source: Home Office; Ministry of Justice/HMCTS
 ---
 
@@ -46,7 +46,7 @@ four different measures at four different stages. They are set out side by side 
 {{asylum/asylum-backlog-peak}} people in June 2023, and now sits below where it stood at the
 end of 2019, when it was {{asylum/asylum-backlog-2019}}. Over the same recent period the
 appeals queue went the other way: {{asylum/asylum-appeals-backlog}} cases outstanding at 30
-June 2026, against {{asylum/asylum-appeals-backlog-previous-year}} a year earlier. **On a
+September 2026, against {{asylum/asylum-appeals-backlog-previous-year}} a year earlier. **On a
 cases basis the appeals queue is now the larger**:
 {{asylum/asylum-appeals-backlog}} appeal cases against
 {{asylum/asylum-backlog-cases-awaiting-an-initial-decision}} cases awaiting a first decision.
@@ -54,7 +54,7 @@ Both figures in that comparison are cases. The first-decision queue's June 2023 
 2019 level, given at the start of this paragraph, are counts of people, and setting either of
 those against an appeal-case count is the error this page exists to correct.
 
-So "the backlog has more than halved" and "the backlog is at a record" are both available,
+So "the backlog has more than halved" and "the backlog is close to a record" are both available,
 from the same release, to anyone willing not to say which queue they mean.
 
 ## Why the claim is misleading
@@ -87,7 +87,7 @@ first-decision queue was so much larger than the others that treating it as "the
 roughly true. That stopped being so as the queues diverged, and the wording did not follow.
 
 There is also a real problem underneath the phrasing. When it was last counted the system held
-a total approaching a quarter of a million cases, and the appeals queue is at a record. Someone
+a total approaching a quarter of a million cases, and the appeals queue is close to its record. Someone
 reaching for one number is usually reaching at something real. The number does not exist; the
 pressure does.
 
@@ -114,15 +114,15 @@ page states it. The people and cases
 figures for the queue come from the same release and count different things.
 
 Appeals: HM Courts and Tribunals Service / Ministry of Justice tribunals statistics, as at 30
-June 2026. A different publisher on a different cycle, and provisional.
+September 2026. A different publisher on a different cycle, and provisional.
 
 Total casework work in progress: Home Office, as at 30 June 2024, the latest available. **Not
 current, and shown as stale rather than dropped**, because the gap is the point:
 the wider breakdown was suspended pending a new caseworking system.
 
 **This page compares stocks with stocks and does not subtract across publishers.** The
-first-decision queue is a point-in-time count at 30 September 2026 and the appeals queue one at
-30 June 2026, each from a different body on its own cycle and in its own unit, so the sentence
+first-decision queue and the appeals queue are both point-in-time counts at 30 September 2026,
+each from a different body on its own cycle and in its own unit, so the sentence
 naming both gives each its own figure rather than a total or a difference.
 
 **On selection.** This site checks propositions that circulate rather than quotations

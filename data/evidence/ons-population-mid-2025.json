@@ -1,0 +1,20 @@
+{
+  "figures": [
+    {
+      "ref": "population/total-uk-population",
+      "previous_value": 69281400,
+      "value": 69483900,
+      "source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/annualmidyearpopulationestimates/mid2025",
+      "fetched_at": "2026-12-22",
+      "quote": "Table 1: Population and annual change for the UK and its constituent countries, mid-2025. UK: population estimate mid-2025 69,483,900; change mid-2024 to mid-2025 227,700"
+    },
+    {
+      "ref": "population/total-uk-population-mid-2024",
+      "previous_value": null,
+      "value": 69256300,
+      "source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/annualmidyearpopulationestimates/mid2025",
+      "fetched_at": "2026-12-22",
+      "quote": "For mid-2024, the UK population was revised to 69,256,300, a decrease of 25,200"
+    }
+  ]
+}
