@@ -9,6 +9,137 @@ underlying statistics. Each figure carries its own `published_date` and `retriev
 
 ## Unreleased
 
+### India's share of immigration moved to the Migration Observatory's December edition, 22 December 2026
+
+**A reserve record, on no page.** `migration/largest-nationality-for-immigration-india` moves from
+16% (year ending June 2025, edition of 18 December 2025) to 17% (year ending June 2026, edition of
+15 December 2026), quoted in `data/evidence/migration-observatory-net-migration-2026-12.json`. The
+briefing's sentence names no period. ONS long-term international migration for the year ending
+June 2026 gives 123,000 Indian immigrants of 738,000, 16.7%, which confirms both the figure and
+the period. The record's study visa clause came from the older edition, was not re-read, and is
+dropped.
+
+### UK population moved to mid-2025, 22 December 2026
+
+**A new edition, read 82 days after it was published.** ONS, Population estimates for the UK:
+mid-2025, published 1 October 2026. `population/total-uk-population` now holds mid-2025,
+69,483,900, quoted from Table 1 in `data/evidence/ons-population-mid-2025.json`.
+
+| Figure | Was | Now |
+| --- | --- | --- |
+| Total UK population | 69,281,400, mid-2024 first estimate | 69,483,900, mid-2025 |
+| Total UK population, mid-2024 (new record) | none | 69,256,300, mid-2024 as revised |
+
+**The born-abroad share keeps a mid-2024 denominator.** The 18.9% for mid-2024 divides a mid-2024
+count, so it now divides by the revised mid-2024 population, a new record quoted from the same
+release. The share is 18.94% on the revised figure and was 18.93% on the first: 18.9% either way.
+The claim check on the born-abroad share shows the revised figure. The share's own edition is
+unchanged.
+
+### Five census-based records moved to the Migration Observatory's new overview, 22 December 2026
+
+**A new edition, read 102 days after it was published.** The Migration Observatory re-issued
+Migrants in the UK: an overview on 11 September 2026, the date the page prints. Nothing watches
+this source, and the five records citing it still named the edition of 9 August 2024. Each now
+cites the new edition, every quote in
+`data/evidence/migration-observatory-migrants-in-the-uk.json` is taken from it, and all five
+describe the same 2021/22 Census measures as before.
+
+| Figure | Was | Now |
+| --- | --- | --- |
+| Non-British (foreign-citizen) share of UK population | 10% | 9.6% |
+| Foreign-born share of total UK population | 16% | 16%, quoted from a different sentence |
+| India's share of the foreign-born population | 9% | 9% |
+| Share of foreign-born residents in London and the South East | 47% | 47% |
+| Share of London residents born abroad | more than 40% | more than 40% |
+
+**The 9.6% is the same measure, more precisely printed.** The earlier edition rounded the share
+of foreign citizens at the 2021/22 Census to 10%. It shows in the glossary.
+
+**The 16% is unchanged, and its quote moved.** The new edition leads with 19% for 2024 and no
+longer prints the sentence that gave 16% with a total population of 66.9 million. It states 16%
+as the national average beside London's share, and the 10.7 million in a sentence of its own, so
+the evidence quotes both. The ONS corroboration in the record's notes, 16.03% summed from table
+UK05, is unaffected.
+
+**Notes re-read.** India's record said the top five countries made up 32% of the foreign-born
+population; the new edition says around a third, and the note says both.
+
+### Asylum appeals moved to July to September 2026, 22 December 2026
+
+**A new edition, read 12 days after it was published and inside this site's one-month
+commitment.** Ministry of Justice, Tribunals statistics quarterly, July to September 2026,
+published 10 December 2026, the date taken from `first_published_at`. Every value was read from
+the accessible main tables published with it, by script, each located by its row and column
+label. The five record values are quoted from their cells in
+`data/evidence/hmcts-tribunals-july-to-september-2026.json`, each from the row for asylum,
+protection and revocation of protection in quarter 2026/27 Q2, or 2025/26 Q2 for the year-earlier
+backlog. The other numbers in the notes and prose below, the waiting times and the chamber-wide
+rate, were read from the same file and the bulletin, and no check holds them.
+
+| Figure | Was | Now |
+| --- | --- | --- |
+| Asylum appeals lodged, table FIA_1 | 11,596, April to June 2026 | 8,557, July to September 2026 |
+| Asylum appeals disposed of, table FIA_2 | 8,709, April to June 2026 | 9,590, July to September 2026 |
+| Asylum appeal success rate, table FIA_3 | 39%, April to June 2026 | 38%, July to September 2026 |
+| Asylum appeals backlog, table FIA_4 | 90,341 at 30 June 2026 | 89,273 at 30 September 2026 |
+| Asylum appeals backlog a year earlier, table FIA_4 | 59,925 at 30 June 2025 | 69,670 at 30 September 2025 |
+
+**The appeals backlog fell, and it is no longer a record.** 89,273 is below the 90,341 of 30 June
+2026, which remains the largest figure in table FIA_4. It is the first quarterly fall in the
+asylum and protection column since April to June 2022, read from every quarter the table holds.
+More asylum appeals were disposed of in the quarter than were lodged. The backlog is still well
+above its level a year earlier.
+
+**The release did not revise the quarter it replaces.** Lodged, disposed of, determined, the 39%
+rate and the 30 June 2026 backlog are all as this site held them. In this edition the percentage
+cells of FIA_2 and FIA_3 hold unrounded shares for the new quarter and display as whole
+percentages; the evidence quotes give both.
+
+**Record notes were re-read against the release.** The backlog note no longer calls the figure a
+record high and says when that stopped being true. The mean time to clear an asylum or protection
+appeal moved from 72 to 71 weeks, table T_3, and the chamber-wide figure the bulletin headlines
+from 65 to 61 weeks. The chamber-wide allowed rate is 37%. The receipts peak, 17,822 in October to
+December 2025, was re-checked against all 78 quarters in table FIA_1 and still holds.
+
+**Page prose was edited at every site that named the old period or called the backlog a record**,
+on the precedent of the 3 November 2026 update: the asylum page, the glossary, the period table on
+`/sources-and-method/`, the home page card, and five claim pages. Where a page said the appeals
+queue was at a record high it now says the queue is just below the record it reached three months
+earlier. The sentence on the asylum page that said the appeal queue grows now says it fell a little
+in the quarter while staying far above its level a year earlier. Both asylum queues are now
+counted at 30 September 2026, so the sentences that gave them different dates give one. No verdict
+and no short answer was changed. **These wording changes are the owner's to confirm**; each keeps
+the sentence true and none was reviewed by a second reader.
+
+**Not established**: that the provisional July to September figures will stand, or that the
+sentences on the claim pages still say what the owner wants them to say now that the queue has
+turned.
+
+### The adult social care record moves to the 2026 report, 22 December 2026
+
+**35% for 2025-26**, replacing 31% for 2024-25, for non-British nationals as a share of the local
+authority and independent sector adult social care workforce in England. Skills for Care published
+The state of the adult social care sector and workforce in England 2026 on 14 October 2026, the
+date taken from the report's own page, and the record was a release behind. No publisher's route is
+watched for this source, so nothing reported it; it was found by a hand check of the sources the
+release check does not watch.
+
+The figure is still this site's subtraction. Quoted: "The proportion of workers with a British
+nationality in the local authority and independent sectors decreased from 69% in 2024/25 to 65% in
+2025/26." 100 minus 65 is 35. The same sentence reprints the 69% the old figure was built on.
+Evidence in `data/evidence/skills-for-care-state-of-the-sector-2026.json`. The record is
+unpublished reserve, so no page changes.
+
+### One typed share on a claim page, corrected, 22 December 2026
+
+**No record moved.** The claim that everyone in asylum accommodation arrived recently said hotels
+held around 17% of everyone supported. That was true at 30 June 2026 and went stale when the
+2 December 2026 update moved both figures: 13,185 of 93,453 at 30 September 2026 is around 14%,
+which is what the asylum page computes from the same two records. The entry of 3 November 2026
+warned that this sentence is typed rather than computed and would need re-reading at the next
+Home Office release.
+
 ### Both EMP06 employment rates move to the November 2026 edition, 2 December 2026
 
 **75.0% for Jul-Sep 2026**, replacing 74.6% for Apr-Jun 2026, for the UK-born employment rate

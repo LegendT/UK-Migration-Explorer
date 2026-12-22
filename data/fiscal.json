@@ -1,6 +1,6 @@
 {
   "theme": "Economic and fiscal impact",
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-22",
   "note": "This is the most contested area. Fiscal-impact estimates depend heavily on method (snapshot vs lifetime), assumptions about return migration, and which spending is attributed to migrants. Across the pre-Brexit static studies summarised by the Migration Observatory, the net fiscal impact, positive or negative, is consistently within about plus or minus 1% of GDP; none of those studies covers the current post-Brexit system. Asylum cost figures are firmer (National Audit Office). Figures here should always be presented with their source and method, not as settled facts.",
   "metrics": [
     {
@@ -233,17 +233,17 @@
     {
       "id": "non-british-nationals-as-a-share-of-the-adult-social-care-wo",
       "metric_name": "Non-British nationals as a share of the local authority and independent sector adult social care workforce (England)",
-      "value": 31,
+      "value": 35,
       "unit": "%",
-      "date": "2025-03-31",
-      "period_label": "2024-25",
+      "date": "2026-03-31",
+      "period_label": "2025-26",
       "geography": "England",
-      "source_name": "Skills for Care, The state of the adult social care sector and workforce in England 2025",
+      "source_name": "Skills for Care, The state of the adult social care sector and workforce in England 2026",
       "source_id": "skills-for-care",
-      "source_url": "https://www.skillsforcare.org.uk/Adult-Social-Care-Workforce-Data/workforceintelligence/resources/Reports/National/The-state-of-the-adult-social-care-sector-and-workforce-in-England-2025.pdf",
-      "published_date": "2025-10-15",
-      "retrieved_date": "2026-08-11",
-      "notes": "Skills for Care prints no non-British share. It states that 69% of the local authority and independent sector workforce had a British nationality in 2024/25, so 31% is 100 minus that, and the two components it publishes for the same base, 25% non-EU and 6% EU, reconcile to the same 31%. THE BASE IS NARROWER THAN THIS RECORD'S NAME: for the whole workforce, including direct payment recipients, the report gives 71% British, which is 29% non-British. Non-EU share has risen from 10% to 25% since 2021-22, around 245,000 filled posts. Overseas arrivals to care roles fell from 105,000 (2023-24) to 50,000 (2024-25). The publication date here is the publisher's own, from the report's page on skillsforcare.org.uk, which states \"Published: 15 October 2025 (data from 2024/25)\" and gives October 2026 as the next update. It read 2025-09-30 until 19 August 2026 and nothing states that date. The PDF itself carries only the year, and its file CreationDate is July 2026, which is when the file was regenerated rather than when the report was published, so neither could settle it.",
+      "source_url": "https://www.skillsforcare.org.uk/Adult-Social-Care-Workforce-Data/workforceintelligence/resources/Reports/National/The-state-of-the-adult-social-care-sector-and-workforce-in-England-2026.pdf",
+      "published_date": "2026-10-14",
+      "retrieved_date": "2026-12-22",
+      "notes": "Skills for Care prints no non-British share. It states that 65% of the local authority and independent sector workforce had a British nationality in 2025/26, down from 69% in 2024/25, so 35% is 100 minus that. THE BASE IS NARROWER THAN THIS RECORD'S NAME: for the adult social care workforce as a whole the report gives 67% British, 27% non-EU and 6% EU, which is 33% non-British. The estimated number of people starting direct care roles in the independent sector after arriving in the UK fell from 105,000 in 2023/24 to 30,000 in 2025/26. MOVED FROM THE 2025 EDITION ON 22 DECEMBER 2026: this record held 31% for 2024-25, which is 100 minus the 69% the new edition reprints as its comparison year. The publication date here is the publisher's own, from the report's page on skillsforcare.org.uk, which states \"Published: 14 October 2026 (data from 2025/26)\" and gives October 2027 as the next update.",
       "confidence_level": "calculated"
     },
     {

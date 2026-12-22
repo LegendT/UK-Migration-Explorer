@@ -109,7 +109,7 @@ choosing which denominator goes unmentioned.
 Small boat arrivals, detected unauthorised arrivals, asylum claims, initial decisions, asylum
 support, asylum-related returns and resettlement: Home Office, immigration system statistics,
 year ending September 2026, published 26 November 2026. Appeals: HM Courts and Tribunals Service and
-the Ministry of Justice, as at 30 June 2026, a different publisher on a different cycle.
+the Ministry of Justice, as at 30 September 2026, a different publisher on a different cycle.
 
 **This site sums one of the figures on this page rather than reading a published total**, and
 its record says so: the detected unauthorised arrivals total, because table IER_01 prints each

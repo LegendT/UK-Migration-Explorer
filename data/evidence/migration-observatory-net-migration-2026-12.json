@@ -1,0 +1,12 @@
+{
+  "figures": [
+    {
+      "ref": "migration/largest-nationality-for-immigration-india",
+      "previous_value": 16,
+      "value": 17,
+      "source_url": "https://migrationobservatory.ox.ac.uk/resources/briefings/long-term-international-migration-flows-to-and-from-the-uk/",
+      "fetched_at": "2026-12-22",
+      "quote": "Indian nationals were by far the largest nationality coming to the UK, accounting for 17% of overall immigration, followed by Chinese (7%) and Nigerian (6%) citizens."
+    }
+  ]
+}

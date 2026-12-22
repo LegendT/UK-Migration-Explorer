@@ -29,7 +29,7 @@ historical_literals: 10.6 million
 figures:
   - population/foreign-born-share-mid-2024
   - population/foreign-born-population-mid-2024
-  - population/total-uk-population
+  - population/total-uk-population-mid-2024
   - population/foreign-born-share-of-total-uk-population
   - population/foreign-born-population-of-the-uk
 layout: claim.njk
@@ -51,7 +51,7 @@ Two things about that figure matter as much as its size. It is an **official sta
 development** and provisional, which means ONS expects to revise it. And ONS publishes no
 percentage at all: the {{population/foreign-born-share-mid-2024}}% is calculated by dividing the
 {{population/foreign-born-population-mid-2024}} estimate by the accredited mid-2024 UK population
-of {{population/total-uk-population}}. The percentage is ours, not ONS's, and both figures it is
+of {{population/total-uk-population-mid-2024}}. The percentage is ours, not ONS's, and both figures it is
 taken from are on this page so anyone can repeat the division.
 
 The last census-based figure is older: {{population/foreign-born-share-of-total-uk-population}}%
@@ -107,7 +107,7 @@ reconcile with the mid-2024 population estimate. Do not use it for this figure.
 ONS, Long-term international migration (provisional), year ending December 2025, published 21 May
 2026, which carries the mid-2024 non-UK-born estimate. The share is calculated by this project:
 {{population/foreign-born-population-mid-2024}} divided by the accredited mid-2024 UK population of
-{{population/total-uk-population}} (ONS mid-year population estimate) is
+{{population/total-uk-population-mid-2024}} (ONS mid-year population estimate, as revised in October 2026) is
 {{population/foreign-born-share-mid-2024}}%. ONS publishes no such percentage.
 
 The 2021/22 Census baseline (Census 2021 for England, Wales and Northern Ireland; Census 2022 for

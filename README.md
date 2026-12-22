@@ -70,7 +70,7 @@ content/                Eleventy input
   assets/style.css        One stylesheet, including the print rules
   assets/favicon.svg      Inline SVG, no binary asset
   404.md                  Served by Netlify when a link into the site goes stale
-  robots.txt              Call 26: admits citing retrieval agents, refuses training crawlers
+  robots.txt              Call 26: admits search, retrieval, and OpenAI/Anthropic/Google/Apple training; refuses the rest
   sitemap.njk             Every built page but the 404, generated from collections.all
 lib/charts.mjs          Build-time SVG charts, four rules enforced in code, two renderings per chart
 lib/citation.mjs        The "How to cite this" block, derived from the records each figure draws
